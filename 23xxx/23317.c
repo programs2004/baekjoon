@@ -1,0 +1,1 @@
+a[51][2],b[31][31]={1},i,j,p,q,r,s;main(x,m,n){scanf("%d%d",&m,&n);for(i=0;i<n;i++)scanf("%d%d",a+i,a[i]+1);qsort(a,n,8,"\x8b\7+\6\xc3");for(i=1;i<m;i++)for(j=0;j<=i;j++)b[i][j]=b[i-1][j]+b[i-1][j-1];for(i=0;i<n;i++){p=a[i][0];q=a[i][1];x*=b[p-r][q-s];r=p;s=q;}printf("%d",x*(1<<(m-r-1)));}

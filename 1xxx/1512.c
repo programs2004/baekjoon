@@ -1,0 +1,1 @@
+char s[6000];i,j,k;main(m,n){scanf("%d%s",&m,s);for(n=3000;m;m--){for(i=k=0;i<m;i++){int a[85]={};for(j=i;s[j];j+=m){a[s[j]]++;k++;}k-=fmax(fmax(a[65],a[67]),fmax(a[71],a[84]));}n=n<k?n:k;}printf("%d",n);}

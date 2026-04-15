@@ -1,0 +1,1 @@
+struct{int x,y;}b[1<<20];a[1001][1001];i,j,k,p,q;f(long*x,long*y){return*x<*y;}main(m,n){for(p=q=scanf("%d",&n);i<n*n;scanf("%d ",&a[i/n+1][i++%n+1]));for(gets(b);~scanf("%d%d",&b[k++].y,b+k);b[k].x=n,b[k].y=n);for(qsort(b,k,8,f);k--;m&=i-p&&j-q,p=--i,q=--j)for(i=p;i<=b[k].y;i++)for(j=q;j<=b[k].x;j++)a[i][j]+=fmax(i-p?a[i-1][j]:0,j-q?a[i][j-1]:0);printf("%d",m?a[n][n]:-1);}

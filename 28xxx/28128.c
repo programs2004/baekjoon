@@ -1,0 +1,1 @@
+a[1002][1002][6],b[1<<20][6],i,j,k,strcmp();main(m,n){scanf("%d%d",&m,&n);for(i=0;i<m;i++)for(j=0;j<n;j++)scanf("%s",a[i]+j);for(i=0;i<m;i++)for(j=0;j<n;j++)if(!strcmp(a[i]+j,a[i+1][j])||!strcmp(a[i]+j,a[i][j+1])||!strcmp(a[i]+j,a[i+2][j])||!strcmp(a[i]+j,a[i][j+2]))strcpy(b+k++,a[i]+j);qsort(b,k,24,strcmp);for(i=0;i<k;i++)if(strcmp(b+i,b+i+1))puts(b+i);k||puts("MANIPULATED");}

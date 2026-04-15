@@ -1,0 +1,1 @@
+a[400],b[400],i,k,n,p,q,r,s=3,t,x,y;main(z){while(~scanf("%d",n?a+i++:&n))a[i-1]/9?x=i-1:0;for(;x-400;){k+=z-1;s==++r?s++,r=1:0;int c[400]={a[b[q++]=x]=p=q=0};c[x]=1;for(x=z=400;p<q;){y=b[p++];if(a[y]&&a[y]<s-1&&(z>c[y]||z==c[y]&&x>y))z=c[x=y];for(i=4;i--;){t=y+pow(-1,i%2)*pow(n,i/2);if(t>=0&&t<n*n&&(i>1||t/n==y/n)&&a[t]<s&&!c[t])c[b[q++]=t]=c[y]+1;}}}printf("%d",k);}

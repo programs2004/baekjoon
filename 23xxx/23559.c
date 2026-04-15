@@ -1,0 +1,1 @@
+a[1<<17],i,x,y,ans;main(m,n){scanf("%d%d",&m,&n);n/=1e3;for(i=0;i<m;i++){scanf("%d%d",&x,&y);a[i]=x-y;ans+=y;n--;}qsort(a,m,4,"\x8b\6+\7\xc3");for(i=0;n>3;i++){if(a[i]<0)break;ans+=a[i];n-=4;}printf("%d",ans);}

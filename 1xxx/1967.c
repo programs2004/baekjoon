@@ -1,0 +1,1 @@
+char a['((']['(('],b['(('];m,n,u,v;f(p,q,r){for(r=b[m<q?m=q,u=p:p]++;r++<n;b[r]||a[p][r]&&f(r,q+a[p][r]));b[p]--;}main(w){while(~scanf("%d%d%d"+!n*4,&u+!n,&v,&w))a[u][v]=a[v][u]=w;f(1,0);f(u,0);printf("%d",m);}

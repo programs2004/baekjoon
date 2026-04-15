@@ -1,0 +1,2 @@
+#import<string.h>
+char*p,a[10001][101];b[10000]={1},i,j,k;c(char*x,char*y){return*x-*y;}f(char*s){int n=strlen(s);n>2&&qsort(s+1,n-2,1,c);}main(m,n){scanf("%d ",&m);for(i=0;i<m;i++){gets(a+i);f(a+i);}qsort(a,m,101,strcmp);for(i=j=0;i<m;i++,b[j]++)if(strcmp(a+i,a+i+1))strcpy(a+j++,a+i);scanf("%d ",&n);while(n--){k=1;gets(a+m);for(p=strtok(a+m," ");p;p=strtok(0," ")){f(p);i=bsearch(p,a,j,101,strcmp)-(int)a;k*=i<0?0:b[i/101];}printf("%d\n",k);}}

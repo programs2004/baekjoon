@@ -1,0 +1,1 @@
+a[1<<20],b[1<<20],c[1<<20],i,j=1,k;p(x){x>=0&x<1e6?!b[x]?b[a[j++]=x]=b[k]+1:0,b[x]>b[k]?c[x]+=c[k]:0:0;}main(m,n){scanf(m="%d %d",a,&n);for(b[*a]=c[*a]=1;k=a[i++],k-n;p(k-1),p(k+1))p(k*2);printf(m,b[k]-1,c[n]);}

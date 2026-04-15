@@ -1,0 +1,1 @@
+x1,y1,x2,y2,x3,y3,x4,y4,m1,m2,m3,cnt;p(a,b,c,d,e,f){return(c-a)*(f-b)-(e-a)*(d-b);}main(n){scanf("%d%d%d%d%d%d%d",&x1,&y1,&x2,&y2,&x3,&y3,&n);while(n--){scanf("%d%d",&x4,&y4);m1=p(x1,y1,x2,y2,x4,y4);m2=p(x2,y2,x3,y3,x4,y4);m3=p(x3,y3,x1,y1,x4,y4);if(m1<=0&m2<=0&m3<=0|m1>=0&m2>=0&m3>=0)cnt++;}printf("%.1f %d",fabs(p(x1,y1,x2,y2,x3,y3))/2,cnt);}

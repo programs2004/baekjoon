@@ -1,0 +1,1 @@
+a[1<<17],b[1<<17],c[1<<18],i,j,k,x,y;main(m,n){scanf("%d%d%d",&m,&n,&x);for(i=0;i<m;i++)scanf("%d",a+i);for(j=0;j<n;j++)scanf("%d",b+j);y=x;for(i=j=k=0;k<m+n;){if(j==n|y>x/2&&i<m){y-=a[i++];c[k++]=-i;}if(i==m|y<=x/2&&j<n){y+=b[j++];c[k++]=j;}}if(y>0)for(i=0;i<m+n;i++)printf("%d ",c[i]);else puts("0");}

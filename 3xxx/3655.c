@@ -1,0 +1,1 @@
+char s[25001];i,j;main(m,n){scanf("%d",&m);while(m--){int a[123]={},b[123]={},sum=0,num=0;scanf("%d%s",&n,s);for(i=0;i<n;i++)a[s[i]]++;while(i--){j=s[i];sum+=a[j]*(num-n+i+1);num+=a[j];a[j]=0;}printf("%d ",sum*5);}}

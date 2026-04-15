@@ -1,0 +1,1 @@
+a[500001],b[500001],i,j,k;main(x,m,n){scanf("%d%d%d",&m,&n,&x);while(x--){scanf("%d%d%d",&i,&j,&k);if(i<2)a[j-1]+=k;else b[j-1]+=k;}for(i=0;i<m;i++){for(j=0;j<n;j++)printf("%d ",a[i]+b[j]);puts("");}}

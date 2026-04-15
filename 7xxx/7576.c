@@ -1,0 +1,1 @@
+a[1<<20],b[1<<20],i,j,k,l,m,n,t;f(x,y){x<0|y<0|x/n|y/m|!!a[y+=x*m]||(a[b[j--,k++]=y]=t+1);}main(x,y){while(~scanf("%d",n?a+i++:&n+!m))i?k+=a[b[k]=i-1]>0,j+=!a[i-1]:0;for(;l<k;f((x=i/m)-1,y=i%m),f(x,y-1),f(x+1,y),f(x,y+1))t=a[i=b[l++]];printf("%d",j?-1:t-1);}

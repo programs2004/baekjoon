@@ -1,0 +1,1 @@
+a[99],i,j,k;main(m,n){scanf("%d%d",&m,&n);for(i=0;i<m;i++)scanf("%d",a+i);qsort(a,m,4,"\x8b\7+\6\xc3");for(i=0;a[i]<0;i+=n)k-=a[i]*2;for(i=m-1;i>=0&a[i]>0;i-=n)k+=a[i]*2;k-=fmax(-*a,a[m-1]);printf("%d",k);}

@@ -1,0 +1,1 @@
+a[1<<17][3],b[1<<17],i;f(p,q,r,s){while(p<q)a[s=(p+q)/2][0]<r?p=s+1:(q=s);return q;}main(n){scanf("%d",&n);for(i=0;i<n;i++)scanf("%d%d%d",a+i,a[i]+1,a[i]+2);qsort(a,n,12,"\x8b\7+\6\xc3");for(i=n;i--;b[i]=fmax(b[i+1],b[f(0,n,a[i][1])]+a[i][2]));printf("%d",*b);}

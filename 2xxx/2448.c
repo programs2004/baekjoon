@@ -1,0 +1,1 @@
+c,i,j,k,l;main(m,n){scanf("%d",&n);for(i=0;i<n;i++){for(j=i+1;j<n;j++)printf(" ");for(j=0;j<2*i+1;j++){c=0;for(m=6;m<=n;m*=2){k=i%m;l=j%m;if(k>=m/2&&2*k-m<l&&l<m){c=1;}}if(c)printf(" ");else printf("*");}for(j=i+1;j<n;j++)printf(" ");puts("");}}

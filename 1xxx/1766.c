@@ -1,0 +1,1 @@
+int*a[32001],b[32001],c[32001],d[32001];main(i,j,m,n,u,v){scanf("%d%d",&m,&n);for(i=0;i<n;i++){scanf("%d%d",&u,&v);a[u]=realloc(a[u],b[u]*4+4);a[u][b[u]++]=v;c[v]++;}for(i=0;i<m;){for(u=1;u<=m;u++){if(!c[u]&!d[u]){d[u]=1;printf("%d ",u);i++;for(j=0;j<b[u];j++)c[a[u][j]]--;break;}}}}

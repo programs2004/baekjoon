@@ -1,0 +1,1 @@
+double a,b,c,s;x1,y1,x2,y2;main(i,m,n){for(scanf("%d",&m);m--;printf("%.5f ",s)){scanf("%d",&n);for(i=s=0;i<n;i++){scanf("%d%d%d%d",&x1,&y1,&x2,&y2);a=pow(x2-x1,2)+pow(y2-y1,2);b=x1*x1+y1*y1;c=x2*x2+y2*y2;s+=acos((b+c-a)/sqrt(b*c*4))/6.2831853;}}}

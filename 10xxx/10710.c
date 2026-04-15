@@ -1,0 +1,1 @@
+a[1001],b[1001],dp[1001][1001],i,j;min(x,y){return x<y?x:y;}main(m,n){scanf("%d%d",&m,&n);for(i=1;i<=m;i++)scanf("%d",a+i);for(i=1;i<=n;i++)scanf("%d",b+i);for(i=1;i<=m;i++)dp[0][i]=1e9;for(i=1;i<=n;i++)for(j=0;j<=m;j++){dp[i][j]=dp[i-1][j];if(j)dp[i][j]=min(dp[i][j],dp[i-1][j-1]+a[j]*b[i]);}printf("%d",dp[n][m]);}

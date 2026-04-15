@@ -1,0 +1,1 @@
+a[100],i,j,k;long dp[100][100],ans;main(m,n){while(scanf("%d%d",&m,&n),m){memset(dp,ans=0,8e4);for(i=0;i<m;i++){dp[i][0]=1;scanf("%d",a+i);}for(i=0;i<m;i++)for(j=1;j<n;j++)for(k=0;k<i;k++)if(a[k]<a[i])dp[i][j]+=dp[k][j-1];for(i=0;i<m;i++)ans+=dp[i][n-1];printf("%ld\n",ans);}}

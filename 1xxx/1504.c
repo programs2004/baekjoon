@@ -1,0 +1,1 @@
+a[867][867],m,n,u,v,w;main(i,j){for(memset(a,1,3e6);~scanf("%d%d%d"+!n*2,&u+!n,&v,&w);w=0)w?a[u][v]=a[v][u]=w:0;while(m++<n)for(i=n;i;i--)for(j=n;j;j--)a[i][j]>(w=a[i][m]+a[m][j])?a[i][j]=i-j?w:0:0;w=fmin(a[1][u]+a[u][v]+a[v][n],a[1][v]+a[v][u]+a[u][n]);printf("%d",w<1e7?w:-1);}

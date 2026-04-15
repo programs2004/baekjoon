@@ -1,0 +1,1 @@
+a[1<<17],i,p,q,r;main(m,n,k){scanf("%d%d%d",&m,&n,&k);for(i=0;i<m;i++)scanf("%d",a+i);qsort(a,m,4,"\x8b\7+\6\xc3");q=m-1;while(p<q){r=fmin(a[p],n-a[q]);k-=r;a[p]-=r;a[q]+=r;if(!a[p])p++;if(a[q]==n)q--;}for(i=0;i<m;i++)if(a[i]&&a[i]!=n)break;puts(i<m|k<0?"NO":"YES");}

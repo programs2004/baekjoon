@@ -1,0 +1,1 @@
+long gen(int len,int a,int d){long num=0;for(int i=0;i<len;i++){int digit=a+d*i;if(digit<0||digit>9)return-1;num*=10;num+=digit;}return num;}int main(void){long N;scanf("%ld",&N);int cnt=N<100?N:99;for(int i=3;i<=18;i++){for(int j=1;j<=9;j++){for(int k=-9;k<=9;k++){long M=gen(i,j,k);if(M!=-1&&M<=N){cnt++;}}}}printf("%d",cnt);return 0;}

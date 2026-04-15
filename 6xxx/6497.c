@@ -1,0 +1,1 @@
+struct{int w,u,v;}a[200000];b[200000],i;f(x){return b[x]-x?b[x]=f(b[x]):x;}g(x,y){x=f(x);y=f(y);b[x<y?x:y]=x>y?x:y;}main(m,n,u,v,w){while(scanf("%d%d",&m,&n),m){for(i=w=0;i<n;i++){scanf("%d%d%d",&a[i].u,&a[i].v,&a[i].w);w+=a[i].w;}for(i=0;i<n;i++)b[i]=i;qsort(a,n,12,"\x8b\7+\6\xc3");for(i=0;i<n;i++){if(f(u=a[i].u)!=f(v=a[i].v)){g(u,v);w-=a[i].w;}}printf("%d ",w);}}

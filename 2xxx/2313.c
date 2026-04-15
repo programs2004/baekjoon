@@ -1,0 +1,1 @@
+long a[1001],b[1001][1001],c[1000][2],i,j,k,ans,cnt,sum;main(m,n){scanf("%d",&m);for(i=0;i<m;i++){sum=-1e6;cnt=0;scanf("%d",&n);for(j=1;j<=n;j++)scanf("%ld",a+j);for(j=1;j<=n;j++)for(k=j;k<=n;k++){b[j][k]=b[j][k-1]+a[k];if(sum<b[j][k]|sum==b[j][k]&k-j<cnt){sum=b[j][k];cnt=k-j;c[i][0]=j;c[i][1]=k;}}ans+=sum;}printf("%ld\n",ans);for(i=0;i<m;i++)printf("%d %d\n",c[i][0],c[i][1]);}

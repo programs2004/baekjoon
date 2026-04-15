@@ -1,0 +1,1 @@
+a[100001],b[100001],m,n;f(x,y){if(b[x]==y)b[x]=-y,m++,f(a[x],y);if(!b[x])b[x]=y,f(a[x],y);}main(i,j){scanf("%d",&i);while(i--){scanf("%d",&n);memset(b,m=0,400004);for(j=1;j<=n;j++)scanf("%d",a+j);for(j=1;j<=n;j++)f(j,j);printf("%d ",n-m);}}

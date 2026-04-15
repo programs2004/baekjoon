@@ -1,0 +1,1 @@
+char*p,a[1<<17];b[1<<17];i,j,k,l;main(m,n){for(gets(a);~scanf("%s%d %*c",p=a,&n);m=puts(m?"]":"error")){for(i=j=k=0;i<n;scanf("%d%*c",b+i++));for(n||scanf("%*c");*p*m;*p++-82?m=i-j,k?i--:j++:(k=!k));if(m)for(printf("["),l=i;l-->j;printf(j-l?"%d,":"%d",b[k?l:i+j+~l]));}}

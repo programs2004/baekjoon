@@ -1,0 +1,1 @@
+a[2223][2223],dp[2223][2223],i,j,p,q;main(n){scanf("%d",&n);for(i=1;i<=n;i++)for(j=1;j<=n;j++)scanf("%d",a[i]+j);for(i=1;i<=n;i++)for(j=1;j<=n;j++){p=fmax(a[i][j]-a[i-1][j]+1,0);q=fmax(a[i][j]-a[i][j-1]+1,0);if(i>1&j>1)dp[i][j]=fmin(dp[i-1][j]+p,dp[i][j-1]+q);else if(i>1)dp[i][j]=dp[i-1][j]+p;else if(j>1)dp[i][j]=dp[i][j-1]+q;}printf("%d",dp[n][n]);}

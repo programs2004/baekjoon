@@ -1,0 +1,1 @@
+a[999][999],dx[]={1,0,-1,0},dy[]={0,1,0,-1},i,j,k,x,y,d,nx,ny;main(m,n){scanf("%d %d",&m,&n);for(k=m*m;k;k--){a[i][j]=k;if(k==n){x=i+1;y=j+1;}nx=i+dx[d];ny=j+dy[d];if(nx<0|ny<0|nx>=m|ny>=m|a[nx][ny])d=(d+1)%4;i+=dx[d];j+=dy[d];}for(i=0;i<m;i++){for(j=0;j<m;j++)printf("%d ",a[i][j]);puts("");}printf("%d %d",x,y);}

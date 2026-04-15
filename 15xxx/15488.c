@@ -1,0 +1,1 @@
+double a[51][51][51];n;double f(x,y,k){if(x<1|y<1|n<x|n<y)return 0;if(k==0)return 1;if(a[x][y][k])return a[x][y][k];return a[x][y][k]=(f(x+1,y+2,k-1)+f(x+2,y+1,k-1)+f(x+2,y-1,k-1)+f(x+1,y-2,k-1)+f(x-1,y-2,k-1)+f(x-2,y-1,k-1)+f(x-2,y+1,k-1)+f(x-1,y+2,k-1))/8;}main(x,y,k){scanf("%d%d%d%d",&n,&x,&y,&k);printf("%.9f",f(x,y,k));}

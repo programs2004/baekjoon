@@ -1,0 +1,2 @@
+#include <stdio.h>
+int tail,head;int arr[5000000];int que[5000000];char buf[1<<20];int read_int(void){char c=getchar_unlocked();while(isspace(c))c=getchar_unlocked();int sign=1;if(c=='-'){sign=-1;c=getchar_unlocked();}int num=0;while(isdigit(c)){num*=10;num+=c-'0';c=getchar_unlocked();}return num*sign;}int main(void){setvbuf(stdout,buf,0,sizeof(buf));int N=read_int();int L=read_int();for(int i=0;i<N;i++)arr[i]=read_int();for(int i=0;i<N;i++){if(tail<head&&que[tail]==i-L)tail++;while(tail<head&&arr[que[head-1]]>=arr[i])head--;que[head++]=i;printf("%d ",arr[que[tail]]);}}

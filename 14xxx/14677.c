@@ -1,0 +1,1 @@
+char a[1501];b[1500][1500];f(x,y,z){if(x>y)return 0;if(b[x][y])return b[x][y];z="DLB"[(y-x)%3];return b[x][y]=fmax(a[x]==z?f(x+1,y)+1:0,a[y]==z?f(x,y-1)+1:0);}main(n){scanf("%d%s",&n,a);printf("%d",f(0,n*3-1));}

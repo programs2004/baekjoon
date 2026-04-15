@@ -1,0 +1,1 @@
+a[1000][2],b[367],i,j,w,h,ans;c(int*x,int*y){return*x-*y?:x[1]-y[1];}main(n){scanf("%d",&n);for(i=0;i<n;i++)scanf("%d%d",a+i,a[i]+1);qsort(a,n,8,c);for(i=0;i<n;i++)for(j=a[i][0];j<=a[i][1];j++)b[j]++;for(i=1;i<367;i++){if(b[i]){w++;h=fmax(h,b[i]);}else{ans+=w*h;w=h=0;}}printf("%d",ans);}

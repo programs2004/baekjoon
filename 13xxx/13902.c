@@ -1,0 +1,1 @@
+a[1001],b[20001],c[10001],i,j;main(m,n){memset(c+1,1,4e4);scanf("%d%d",&m,&n);for(i=1;i<=n;i++)scanf("%d",a+i);for(i=0;i<=n;i++)for(j=i+1;j<=n;j++)b[a[i]+a[j]]=1;for(i=1;i<=m;i++)for(j=1;j<=i;j++)if(b[j])c[i]=fmin(c[i],c[i-j]+1);printf("%d",c[m]<1e6?c[m]:-1);}

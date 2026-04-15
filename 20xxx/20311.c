@@ -1,0 +1,1 @@
+a[1<<19][2],b[1<<19],i,j,k;main(m,n){scanf("%d%d",&m,&n);for(i=0;i<n;i++){scanf("%d",a+i);a[i][1]=i+1;}qsort(a,n,8,"\x8b\6+\7\xc3");for(i=0;i<n;i++)for(j=0;j<a[i][0];j++){b[k]=a[i][1];k+=2;if(k>=m)k=1;}for(i=1;i<m;i++)if(b[i]==b[i-1])break;if(i<m)puts("-1");else for(i=0;i<m;i++)printf("%d ",b[i]);}

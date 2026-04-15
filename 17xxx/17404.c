@@ -1,0 +1,1 @@
+a[1001][3],b[1001][3];i,j,k;main(m,n){scanf("%d",&n);while(i++<n)scanf("%d%d%d",&a[i][0],&a[i][1],&a[i][2]);m=1e6;for(i=0;i<3;i++){memcpy(b,a,12012);for(j=0;j<3;j++)if(i!=j)b[1][j]=1e4;for(j=2;j<=n;j++){b[j][0]+=fmin(b[j-1][1],b[j-1][2]);b[j][1]+=fmin(b[j-1][0],b[j-1][2]);b[j][2]+=fmin(b[j-1][0],b[j-1][1]);}for(j=0;j<3;j++)if(i!=j)m=fmin(m,b[n][j]);}printf("%d",m);}

@@ -1,0 +1,1 @@
+a[9999],b[9999],c[9999],d[9999],i,j;f(x,y){d[a[j]=x%10000]++||(b[j]=i,c[j++]=y);}g(x){x?g(b[x]),putchar(c[x]):0;}main(m,n){for(gets(a);~scanf("%d%d",a,&n);g(i),puts(""))for(j=!!memset(d,i=0,4e4);m=a[i],m-n;i++)f(m*2,68),f(m+9999,83),f(m/10+m%10*1000,82),f(m/1000+m%1000*10,76);}

@@ -1,0 +1,1 @@
+a[1<<19],b[1<<19];main(i,j,k,l,m,n){while(~scanf("%d",a-i--))b[~i]=~i;for(k=~i-2;i=k;)for(j=k=0;j++<i;(m=a[l+1])<n?a[l]^=m^(a[l+1]=n),--l?b[++k]=l:0,--*a||(i=k=0):0)n=a[l=b[j]];printf(*a?"-1":"%d %d",m,n);}

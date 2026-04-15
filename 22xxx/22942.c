@@ -1,0 +1,1 @@
+a[1<<19][2],b[1<<19],i,j,k;main(n,x,y){scanf("%d",&n);for(i=0;i<n;i++){scanf("%d%d",&x,&y);a[j][0]=x-y;a[j++][1]=i;a[j][0]=x+y;a[j++][1]=i;}qsort(a,j,8,"\x8b\7+\6\xc3");for(i=0;i<j;i++){if(k&&b[k-1]==a[i][1])k--;else b[k++]=a[i][1];}puts(k?"NO":"YES");}

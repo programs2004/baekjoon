@@ -1,0 +1,1 @@
+a[50],i,j,k,s;main(m,n){scanf("%d",&n);for(i=0;i<n;i++)scanf("%d",a+i);scanf("%d",&s);for(i=0;s&&i<n;i++){m=a[k=i];for(j=i+1;j<n&j<=i+s;j++)if(m<a[j])m=a[k=j];for(s-=k-i;k>i;k--)a[k]=a[k-1];a[i]=m;}for(i=0;i<n;i++)printf("%d ",a[i]);}

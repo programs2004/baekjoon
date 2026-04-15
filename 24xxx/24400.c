@@ -1,0 +1,1 @@
+a['(('],b['(('];i,j,k,m,n;f(p,q){a[p]^=a[q]^(a[q]=a[p]);if(i==p|i==q)for(i=m;i&&a[i]==b[i];k|=!--i);}g(p,q,r,s){for(r=s=p;s<q;s++)a[q]<a[s]||f(r++,s);r-q?f(r,q):0;(s=n+p+~r)?s>0?n=s,g(r+1,q):g(p,r-1):0;}main(){for(scanf("%d%d",&m,&n);i++<m;scanf("%d",a+i));while(~scanf("%d",++j+b));f(j,j);g(1,m);putchar(k|48);}

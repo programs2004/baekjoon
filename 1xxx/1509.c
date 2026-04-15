@@ -1,0 +1,1 @@
+char a[2501],b[2500][2500];c[2500],i,j,k;main(n){gets(a);n=strlen(a);memset(c,1,10000);for(i=0;i<n;i++)b[i][i]=1;for(i=0;i<n-1;i++)if(a[i]==a[i+1])b[i][i+1]=1;for(i=2;i<n;i++)for(j=i;j<n;j++)if(a[k=j-i]==a[j]&b[k+1][j-1])b[k][j]=1;for(i=0;i<n;i++)for(j=0;j<=i;j++)if(b[j][i])c[i]=fmin(c[i],c[j-1]+1);printf("%d",c[n-1]);}

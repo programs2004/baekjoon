@@ -1,0 +1,1 @@
+int*a[1<<17],b[1<<17],dp[1<<17][8],i,k=1e9+7,ans;f(p,q,r,s){if(!q)return 1;if(dp[p][q])return dp[p][q];for(r=s=0;r<b[p];r++)s=(s+f(a[p][r],q-1))%k;return dp[p][q]=s;}main(m,n,u,v){scanf("%d%d",&m,&n);while(n--){scanf("%d%d",&u,&v);a[u]=realloc(a[u],b[u]*4+4);a[v]=realloc(a[v],b[v]*4+4);a[u][b[u]++]=v;a[v][b[v]++]=u;}for(i=1;i<=m;i++)ans=(ans+f(i,7))%k;printf("%d",ans);}

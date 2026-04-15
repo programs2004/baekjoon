@@ -1,0 +1,1 @@
+a[1001][1001],m,i,k,n,l;main(j){while(~scanf("%d%d%d",&i+!m,&j,&l+!n))a[i][j]=l;while(m/++k)for(i=m;i;i--)for(j=m;j;j--)i-j&&a[i][k]*a[k][j]?a[i][j]=fmin(a[i][j]?:1e9,a[i][k]+a[k][j]):0;while(--k)i=fmax(i,a[k][n]+a[n][k]);printf("%d",i);}

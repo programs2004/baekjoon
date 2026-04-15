@@ -1,0 +1,1 @@
+a[1<<19],i,j,k;f(x,y){a[x]^=a[y]^(a[y]=a[x]);}g(x,y){a[x]>a[y=x/2]&x>1?f(x,y),g(y):0;}h(x,y){a[x]<a[y+=a[y=x*2]<a[y+1]&y+1<i]&y<i?f(x,y),h(y):0;}main(x,m,n){scanf("%d%d",&m,&n);while(m--){scanf("%d",&x);j+=a[++i]=x;g(i);while(j>=n){k++;f(1,i);h(1);j-=a[i--]*2;}}printf("%d",k);}

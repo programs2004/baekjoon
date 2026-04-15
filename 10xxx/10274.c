@@ -1,0 +1,2 @@
+#include <stdio.h>
+int max(int x,int y){return x>y?x:y;}int min(int x,int y){return x<y?x:y;}int read(void){char c;while(isspace(c=getchar_unlocked()));int sign=1;if(c=='-'){sign=-1;c=getchar_unlocked();}int num=0;do{num*=10;num+=c-'0';}while(isdigit(c=getchar_unlocked()));return sign*num;}void solve(void){int N=read();int sum=0;int s1=0,s2=0;int mn=0,mx=0;for(int i=1;i<=N;i++){int val=read();sum+=val;mn=min(mn,s1=min(s1+val,0));mx=max(mx,s2=max(s2+val,0));}printf("%d\n",max(mx,sum-mn));}int main(void){int T=read();while(T--)solve();}

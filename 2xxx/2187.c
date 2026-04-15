@@ -1,0 +1,1 @@
+a[1000][3],i,j,k;main(m,n,r,c){scanf("%d%d%d",&n,&r,&c);for(i=0;i<n;i++)scanf("%d%d%d",a+i,a[i]+1,a[i]+2);for(i=0;i<n;i++)for(j=0;j<n;j++)if(abs(a[i][0]-a[j][0])<r&abs(a[i][1]-a[j][1])<c){m=abs(a[i][2]-a[j][2]);k=k>m?k:m;}printf("%d",k);}

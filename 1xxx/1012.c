@@ -1,0 +1,1 @@
+a[52][52];i,j,k;f(x,y){return a[x][y]?a[x][y]=0,f(x-1,y),f(x,y-1),f(x+1,y),!f(x,y+1):0;}main(m,n){for(gets(a);~scanf("%d%d%d",&m,&n,&k);printf("%d ",~k)){for(;k--;a[i+1][j+1]=1)scanf("%d%d",&i,&j);for(m*=n;m--;k-=f(m/n+1,m%n+1));}}

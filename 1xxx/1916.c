@@ -1,0 +1,1 @@
+w,a[1117][1118],b[999],c[999],n,u,v;main(i,j){for(memset(b,9,5e6);~scanf("%d%d%d"+!n*2,&u+!n,&v,&w);w=1e8)a[u][v]=fmin(w,a[u][v]);for(b[u]=0;i++<n;w=1e8){for(j=0;j++<n;!c[j]&b[j]<w?w=b[u=j]:0);for(c[u]=1;--j;b[j]=fmin(b[j],b[u]+a[u][j]));}printf("%d",b[v]);}

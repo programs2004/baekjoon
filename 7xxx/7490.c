@@ -1,0 +1,1 @@
+a[9],i,n;f(x,y){if(x>n){for(i=1;!y&i<=n;i++)printf(i<n?"%d%c":"%d\n",i,a[i+1]);}else{a[x]=43;a[x+1]=32;x<n&&f(x+2,y+x*11+1);f(x+1,x+y);a[x]=45;a[x+1]=32;x>1&x<n&&f(x+2,y-x*11-1);x>1&&f(x+1,y-x);}}main(){for(gets(a);~scanf("%d",&n);puts(""))f(1,0);}

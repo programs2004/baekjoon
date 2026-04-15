@@ -1,0 +1,1 @@
+a[4000],n;p(x){int i,j,k=1e9;for(i=x;i<=n;i++){j=(a[i-1]-a[i-2])*x-(a[i-1]-a[i-x-1]);k=j<k?j:k;}return k;}main(i,m){scanf("%d",&m);while(m--){scanf("%d",&n);for(i=0;i<n;i++)scanf("%d",a+i);qsort(a,n,4,"\x8b\7+\6\xc3");for(i=1;i<n;i++)a[i]+=a[i-1];long sum=0;for(i=0;i<=n;i++)sum+=p(i);printf("%ld\n",sum);}}

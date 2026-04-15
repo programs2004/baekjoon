@@ -1,0 +1,1 @@
+a[1001][32][2],i,j,k;main(m,n){scanf("%d%d",&m,&n);for(i=1;i<=m;i++){scanf("%d",&k);for(j=1;j<=n+1;j++){a[i][j][0]=fmax(a[i-1][j][0],a[i-1][j-1][1])+k%2;a[i][j][1]=fmax(a[i-1][j][1],a[i-1][j-1][0])+!(i<2&j<2|k<2);}}printf("%.f",fmax(a[m][n+1][0],a[m][n+1][1]));}

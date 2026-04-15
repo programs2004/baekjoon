@@ -1,0 +1,1 @@
+char a[400][400];i,j,k;main(m,n){scanf("%d",&n);n=n*4-3;m=n>1?n+2:1;for(i=0;i<=n/2;i++)for(j=i;j<m-i;j++)for(k=i;k<n-i;k++)a[j][k]=i%2?32:42;for(i=n-1;i>n/2;i--)a[n-i][i]=i%2?42:32;a[1][1]=0;for(i=0;i<m;i++)puts(a+i);}

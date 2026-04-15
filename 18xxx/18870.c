@@ -1,0 +1,1 @@
+a[1<<20],b[1<<20];n,i,j,k;main(s){for(gets(a);~scanf("%d",a+n);b[n++]=a[n]);for(qsort(b,n,4,s="\x8b\7+\6\xc3");i<n;b[i++]-b[i]?b[++k]=b[i]:0);while(j<n)printf("%d ",(bsearch(a+j++,b,k,4,s)-(int)b)/4);}

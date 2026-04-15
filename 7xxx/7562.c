@@ -1,0 +1,1 @@
+a[90000],b[300][300],i,j,k;main(n,p,q,r,s,x,y){for(gets(&n);~scanf("%d%d%d%d%d",&n,&p,&q,&r,&s);printf("%d ",b[r][s])){memset(b,i=j=0,36e4);a[j++]=p*n+q;while(i<j){p=a[i]/n;q=a[i++]%n;for(k=8;k--;){x=p+(k/2%2?1:2)*(k%2?-1:1);y=q+(k/2%2+1)*(k/4?-1:1);if(x>=0&y>=0&x<n&y<n&!b[x][y]){b[x][y]=b[p][q]+1;a[j++]=x*n+y;}}}}}

@@ -1,0 +1,1 @@
+a[2000],b[2000],dp[2000][2000],i,n;dfs(x,y){if(x==n|y==n)return 0;if(dp[x][y]+1)return dp[x][y];int res=0;res=fmax(res,dfs(x+1,y));res=fmax(res,dfs(x+1,y+1));if(a[x]>b[y])res=fmax(res,dfs(x,y+1)+b[y]);return dp[x][y]=res;}main(){scanf("%d",&n);memset(dp,-1,16e6);for(i=0;i<n;i++)scanf("%d",a+i);for(i=0;i<n;i++)scanf("%d",b+i);printf("%d",dfs(0,0));}

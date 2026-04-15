@@ -1,0 +1,1 @@
+a[2001],b[2001][2001],i,j;main(n){scanf("%d",&n);for(i=1;i<=n;i++)scanf("%d",a+i);for(i=1;i<=n;i++)b[i][i]=1;for(i=1;i<n;i++)if(a[i]==a[i+1])b[i][i+1]=1;for(i=3;i<=n;i++)for(j=1;i+j<n+2;j++)if(a[j]==a[i+j-1]&b[j+1][i+j-2])b[j][i+j-1]=1;scanf("%*d");while(~scanf("%d%d",&i,&j))printf("%d ",b[i][j]);}

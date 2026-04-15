@@ -1,0 +1,1 @@
+a[101],b[101][101],i,j,k,m,n,r,s;main(u,v,w){scanf("%d%d%*d",&n,&m);for(i=1;i<=n;i++)scanf("%d",a+i);for(i=1;i<=n;i++)for(j=1;j<=n;j++)if(i!=j)b[i][j]=1e9;while(~scanf("%d%d%d",&u,&v,&w))b[u][v]=b[v][u]=w;for(k=1;k<=n;k++)for(i=1;i<=n;i++)for(j=1;j<=n;j++)b[i][j]=fmin(b[i][j],b[i][k]+b[k][j]);for(i=1;i<=n;i++){s=0;for(j=1;j<=n;j++)if(b[i][j]<=m)s+=a[j];r=r>s?r:s;}printf("%d",r);}

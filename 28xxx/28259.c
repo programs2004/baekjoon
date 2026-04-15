@@ -1,0 +1,1 @@
+long a[500],b[61][500],i,j,k,x;long min(long x,long y){return x<y?x:y;}main(m,n){scanf("%d%d%*d",&m,&n);while(~scanf("%d",&k))a[k]=1;for(i=0;i<m;i++)b[0][i]=!a[i];for(i=1;i<=n;i++){for(j=0;j<m;j++){x=b[i-1][0]+b[i-1][(j+m)%m];for(k=1;k<m;k++)x=min(x,b[i-1][k]+b[i-1][(j-k+m)%m]);b[i][j]=x+!a[j];}}x=b[n][0];for(i=1;i<m;i++)x=min(x,b[n][i]);printf("%ld",x);}

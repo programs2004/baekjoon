@@ -1,0 +1,1 @@
+m,a[9999];n,i,j,k;main(s){for(memset(a,1,4e4);~scanf("%d%d",&i+!n,&j);i?a[i*n+j]=a[--i+--j*n]=1:0);for(i=n;i--;)for(j=n*n;j--;a[j]=fmin(a[j],a[i+j-j%n]+a[i*n+j%n]));for(;++i<n;s<m?m=s,k=i:0)for(j=s=0;j<n;s+=a[i*n+j++]);printf("%d",k+1);}

@@ -1,0 +1,1 @@
+a[100][3],i,j,k;main(m,n){while(scanf("%d",&n),n){int b[50]={};for(i=0;i<n;i++){scanf("%d%d",a[i]+1,a[i]+2);a[i][0]=a[i][2]-a[i][1];}qsort(a,n,12,"\x8b\7+\6\xc3");for(i=k=0;i<n;i++)for(j=a[i][1]*2;j<a[i][2]*2;j++)if(!b[j]){b[j]=++k;break;}printf("On day %d Emma can attend as many as %d parties.\n",m++,k);}}

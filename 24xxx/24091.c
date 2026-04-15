@@ -1,0 +1,1 @@
+a['(('];k;f(i,j){a[i]^=a[j]^(a[j]=a[i]);if(!--*a)while(k++<a[-1])printf("%d ",a[k]);}g(p,q,r,s){if(p<q){for(r=s=p;s<q;s++)a[q]<a[s]||f(r++,s);q-r?f(q,r):0;g(p,r-1);g(r+1,q);}}main(n){while(~scanf("%d",a-n))n--;g(1,~n);*a>0&&puts("-1");}

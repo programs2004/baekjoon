@@ -1,0 +1,1 @@
+p(long a,long b,int c,int d,int e,int f){a=(c-a)*(f-b)-(e-a)*(d-b);return a<0?-1:a>0;}main(a,b,c,d,e,f,g,h){scanf("%d%d%d%d%d%d%d%d",&a,&b,&c,&d,&e,&f,&g,&h);printf("%d",p(a,b,c,d,e,f)*p(a,b,c,d,g,h)<0&p(e,f,g,h,a,b)*p(e,f,g,h,c,d)<0);}

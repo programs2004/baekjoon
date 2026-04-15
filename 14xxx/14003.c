@@ -1,0 +1,1 @@
+a[1<<20],b[1<<20],c[1<<20],m,n,i,j;main(p,q,r){scanf("%d",&n);for(i=0;i<n;i++)scanf("%d",a+i);for(i=0;i<n;i++){for(p=0,q=m+1;p+1<q;b[r]<a[i]?p=r:(q=r))r=(p+q)/2;b[q]=a[i];c[i]=q;m+=m<q;}for(printf("%d ",m);n--;){if(c[n]==m){b[j++]=a[n];m--;}}while(j--)printf("%d ",b[j]);}

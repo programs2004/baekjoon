@@ -1,0 +1,1 @@
+a[20][2],b[20],x,m,n;f(p,q,r,s){if(q==m&r<=n&n<=s){n-=r;int t,u;for(p=0;p<x;p++){t=0;if(b[p]){t=a[p][0];u=fmin(n,a[p][1]-t);t+=u;n-=u;}printf("%d ",t);}exit(0);}for(;p<x;p++){b[p]=1;f(p+1,q+1,r+a[p][0],s+a[p][1]);b[p]=0;}}main(i){scanf("%d%d%d",&x,&m,&n);for(i=0;i<x;i++)scanf("%d%d",a+i,a[i]+1);f(0,0,0,0);puts("-1");}

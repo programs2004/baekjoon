@@ -1,0 +1,1 @@
+a[8][8],dp[8][8][3],i,j,k,l,ans=1e3;main(m,n){scanf("%d%d",&m,&n);for(i=1;i<=m;i++)for(j=1;j<=n;j++)scanf("%d",a[i]+j);for(i=1;i<=m;i++)for(j=0;j<=n+1;j++)for(k=0;k<3;k++)dp[i][j][k]=1e3;for(i=1;i<=m;i++)for(j=1;j<=n;j++)for(k=0;k<3;k++){for(l=0;l<3;l++)if(k!=l)dp[i][j][k]=fmin(dp[i][j][k],a[i][j]+dp[i-1][j+(k-1)][l]);if(i==m)ans=fmin(ans,dp[i][j][k]);}printf("%d",ans);}

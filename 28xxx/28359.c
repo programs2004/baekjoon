@@ -1,0 +1,1 @@
+a[1000],b[1001],i,sum,max;main(n){scanf("%d",&n);for(i=0;i<n;i++){scanf("%d",a+i);sum+=a[i];max=fmax(max,++b[a[i]]*a[i]);}qsort(a,n,4,"\x8b\7+\6\xc3");printf("%d\n",sum+max);for(i=0;i<n;i++)printf("%d ",a[i]);}

@@ -1,0 +1,1 @@
+a[1001][1001],b[1001],c[1001],i,j,k,n;f(u,v,w){if(c[u]>-1)return c[u];for(v=w=0;v++<n;)if(a[u][v])w=fmax(w,f(v));return c[u]=w+b[u];}main(u,v,w){scanf("%d",&i);while(i--){scanf("%d%d",&n,&k);memset(a,0,4008004);for(j=1;j<=n;j++)scanf("%d",b+j),c[j]=-1;for(;k--;a[v][u]=1)scanf("%d%d",&u,&v);scanf("%d",&w);printf("%d ",f(w));}}

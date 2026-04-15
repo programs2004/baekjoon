@@ -1,0 +1,1 @@
+a[500][500],b[500][500],dx[]={1,-1,0,0},dy[]={0,0,1,-1},m,n;f(x,y,s,k){if(!x&!y)return 1;if(x<0|y<0|x>=m|y>=n)return 0;if(b[x][y]+1)return b[x][y];s=0;for(k=0;k<4;k++)if(a[x+dx[k]][y+dy[k]]>a[x][y])s+=f(x+dx[k],y+dy[k]);return b[x][y]=s;}main(i,j){scanf("%d%d",&m,&n);for(i=0;i<m;i++)for(j=0;j<n;j++)scanf("%d",a[i]+j),b[i][j]=-1;printf("%d",f(m-1,n-1));}

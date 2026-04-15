@@ -1,0 +1,1 @@
+a[128],b[128],c[128],i,j;p(int*x){memset(x,i=0,512);while(scanf("%s",&j),j&=127,j!='e'){if(i>1&j!='n'){x[a[--i]]=j;x[a[--i]]=j;}a[i++]=j;}x[*a]=*a;}main(n){scanf("%d",&n);while(n--){p(b);p(c);for(i=65;i<91&b[i]==c[i];i++);puts(i>90?"true":"false");}}

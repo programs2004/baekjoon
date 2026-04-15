@@ -1,0 +1,1 @@
+a[100000],b[5][5][100000],i;f(x,y){if(x==y)return 1;if(x==0)return 2;if(abs(x-y)==2)return 4;return 3;}g(x,y,n){if(i==n)return 0;if(b[x][y][n])return b[x][y][n];return b[x][y][n]=fmin(g(a[n],y,n+1)+f(x,a[n]),g(x,a[n],n+1)+f(y,a[n]));}main(){while(scanf("%d",a+i),a[i])i++;printf("%d",g(0,0,0));}

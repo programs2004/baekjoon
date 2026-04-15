@@ -1,0 +1,1 @@
+a[20],b[10001]={1},i,j;main(x,m,n){scanf("%d",&x);while(x--){scanf("%d",&m);for(i=0;i<m;i++)scanf("%d",a+i);scanf("%d",&n);memset(b+1,0,4e4);for(i=0;i<m;i++)for(j=a[i];j<=n;j++)b[j]+=b[j-a[i]];printf("%d ",b[n]);}}

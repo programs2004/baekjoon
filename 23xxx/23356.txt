@@ -1,0 +1,6 @@
+:1 0 >a >b Zb6
+:2 Gba3 <a >a Za4 J2
+:3 <b >b Zb5 J2
+:4 Pb J1
+:5 Pa J1
+:6 Pa

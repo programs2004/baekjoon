@@ -1,0 +1,1 @@
+a[100000][2],b[100000],c[100000],i,j,k,m,n,p,q,r;main(){scanf("%d",&n);for(i=0;i<n;i++)scanf("%d%d",a+i,a[i]+1);qsort(a,n,8,"\x8b\7+\6\xc3");for(i=0;i<n;i++){for(p=0,q=m+1;p+1<q;b[r]<a[i][1]?p=r:(q=r))r=(p+q)/2;b[q]=a[i][1];c[i]=q;m+=m<q;}printf("%d ",n-m);for(i=n;i--;)if(c[i]==m){m--;b[j++]=a[i][0];}for(i=0;i<n;i++){if(a[i][0]==b[j-1])j--;else printf("%d ",a[i][0]);}}

@@ -1,0 +1,1 @@
+a[8],b[8],c[8],i,k;f(n,i,x,y,z){if(n==8){for(i=0;i<8;i++){x=c[i];y=c[(i+1)%8];z=c[(i+2)%8];if(y*(x+z)<sqrt(2)*x*z)break;}if(i==8)k++;}else for(i=0;i<8;i++){if(!b[i]){b[i]=1;c[n]=a[i];f(n+1);b[i]=0;}}}main(){while(~scanf("%d",a+i++));f(0);printf("%d",k);}

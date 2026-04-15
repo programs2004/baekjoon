@@ -1,0 +1,1 @@
+a[100001];f(m,n,k){m=a[m];n=a[n];for(k=0;m;m/=256,n/=256)k+=m%256!=n%256;return k;}main(i,j,k,l,m,n){scanf("%d",&m);while(m--){scanf("%d",&n);for(i=0;i<n;i++)scanf("%s",a+i);l=12;if(n<=32)for(i=0;i<n;i++)for(j=0;j<i;j++)for(k=0;k<j;k++)l=fmin(l,f(i,j)+f(j,k)+f(k,i));printf(n<=32?"%d ":"0 ",l);}}

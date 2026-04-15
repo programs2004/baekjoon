@@ -1,0 +1,1 @@
+p(long a,long b,int c,int d,int e,int f){a=(c-a)*(f-b)-(e-a)*(d-b);return a<0?-1:a>0;}main(a,b,c,d,e,f,g,h,x,y){scanf("%d%d%d%d%d%d%d%d",&a,&b,&c,&d,&e,&f,&g,&h);x=p(a,b,c,d,e,f)*p(a,b,c,d,g,h);y=p(e,f,g,h,a,b)*p(e,f,g,h,c,d);printf("%d",x==0&y==0?fmin(a,c)<=fmax(e,g)&fmin(e,g)<=fmax(a,c)&fmin(b,d)<=fmax(f,h)&fmin(f,h)<=fmax(b,d):x<=0&y<=0);}

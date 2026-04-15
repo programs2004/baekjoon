@@ -1,0 +1,1 @@
+a[100000],b[100000],i,j,k,p,q;main(m,n){scanf("%d",&n);for(i=0;i<n;i++)scanf("%d",&m),a[m]=i;for(i=0;i<n;i++)scanf("%d",&m),b[i]=a[m];memset(a,0,4e5);for(i=0;i<n;i++){for(p=0,j=k+1;p+1<j;a[q]<b[i]?p=q:(j=q))q=(p+j)/2;a[j]=b[i];k+=k<j;}printf("%d ",k);}

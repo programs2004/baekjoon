@@ -1,0 +1,1 @@
+long a[501],b[501][501],n;f(i,j,k){if(i==j)return 0;if(!b[i][j]){b[i][j]=1e10;for(k=i;k<=j;k++)b[i][j]=fmin(b[i][j],f(i,k)+f(k+1,j)+a[i-1]*a[k]*a[j]);}return b[i][j];}main(i,j){while(~scanf("%d%d",&i,&j))a[n++]=j;a[--n]=i;printf("%d",f(1,n));}

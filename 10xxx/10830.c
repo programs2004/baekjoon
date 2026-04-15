@@ -1,0 +1,1 @@
+a[],b[25];long i,j,k,m,n;f(int*p){int c[25]={};for(i=n*n*n;i--;c[j=i/n]+=p[i%n+j-j%n]*a[i%n*n+j%n]%1000);memcpy(p,c,99);}main(){for(scanf("%d%ld",&n,&m);~scanf("%d",a+i);b[i/n*n+i++/n]=1);for(;m;m/=2)m%2&&f(b),f(a);while(k<n*n)printf(k%n?"%d ":"%d\n",b[k++]%1000);}

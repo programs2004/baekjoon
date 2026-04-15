@@ -1,0 +1,1 @@
+char a[999],b[999],c[999];d[1001][1001],i,k;main(j){for(gets(a+1),gets(b+1);a[++i];)for(j=0;b[++j];d[i][j]=a[i]-b[j]?fmax(d[i][j-1],d[i-1][j]):d[i-1][j-1]+1);printf("%d ",d[--i][--j]);while(d[i][j]){if(d[i][j]==d[i-1][j]){i--;}else if(d[i][j]==d[i][j-1]){j--;}else{c[k++]=a[i];i--;j--;}}while(k--)putchar(c[k]);}

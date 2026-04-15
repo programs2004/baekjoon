@@ -1,0 +1,1 @@
+char a[50],b[51],m;f(x,y){for(y=x/2;y--;b[y]^=b[x+~y]^=b[y]^=b[x+~y]);}g(x,y){y=!strncmp(a,b,x);if(m<x&b[x-1]<66)y|=g(x-1);if(m<x&*b>65)f(x),y|=g(x-1),f(x);return y;}main(n){scanf("%s%n%s%n",a,&m,b,&n);putchar(g(n+~m)|48);}

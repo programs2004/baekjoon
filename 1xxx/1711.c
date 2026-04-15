@@ -1,0 +1,1 @@
+long a[1500][2],i,j,k,m,n,x,y,z;long f(long x){return x*x;}main(){scanf("%d",&n);for(i=0;i<n;i++)scanf("%ld%ld",a+i,a[i]+1);for(i=0;i<n;i++)for(j=0;j<i;j++)for(k=0;k<j;k++){long x=f(a[i][0]-a[j][0])+f(a[i][1]-a[j][1]);long y=f(a[i][0]-a[k][0])+f(a[i][1]-a[k][1]);long z=f(a[j][0]-a[k][0])+f(a[j][1]-a[k][1]);if(x==y+z|y==x+z|z==x+y)m++;}printf("%d",m);}

@@ -1,0 +1,1 @@
+a[10][101][1024],m,n=1e9;f(x,y,z){if(x<0|x>9)return 0;z|=(1<<x);if(y==m)return z==1023;return a[x][y][z]?:(a[x][y][z]=(f(x-1,y+1,z)+f(x+1,y+1,z))%n);}main(i,k){scanf("%d",&m);k=0;for(i=1;i<10;i++){k+=f(i,1,0);k%=n;}printf("%d",k);}

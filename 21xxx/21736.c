@@ -1,0 +1,1 @@
+a[600][600],b[600][600],i,j,k,m,n;f(x,y){if(x<0|y<0|x>=m|y>=n|a[x][y]=='X'|b[x][y]!=0)return;k+=a[x][y]=='P';b[x][y]=1;f(x-1,y);f(x,y-1);f(x+1,y);f(x,y+1);}main(x,y){scanf("%d%d",&m,&n);for(i=0;i<m;i++)for(j=0;j<n;j++){scanf(" %c",a[i]+j);if(a[i][j]=='I')x=i,y=j;}f(x,y);printf(k?"%d":"TT",k);}

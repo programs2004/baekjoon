@@ -1,0 +1,1 @@
+a[32],i;f(x,y){if(y<4|y>27)a[x]&=~32;a[y]=a[x];a[x]=46;}g(x,y){a[(x+y)/2+!(y/4%2)]=46;f(x,y);}main(x,m,n){for(i=0;i<32;i++)scanf(i/4%2?"%c- ":"-%c ",a+i);scanf("%*c%d",&x);while(x--){if(scanf("%d-%d",&m,&n)>1)f(m-1,n-1);while(scanf("x%d",&n)){g(m-1,n-1);m=n;}}for(i=0;i<32;i++){printf(i/4%2?"%c-":"-%c",a[i]);i%4>2&&puts("");}}

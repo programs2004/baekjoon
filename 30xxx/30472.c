@@ -1,0 +1,1 @@
+long p,q,r,s;a[1<<17][2];c(int*x,int*y){return*y-*x+x[1]-y[1];}main(n){scanf("%d",&n);for(p=0;p<n;p++)scanf("%d%d",a+p,a[p]+1);qsort(a,n,8,c);for(p=0;p<n;p++){s+=r+=a[p][0];r-=a[p][1];q=q<r?q:r;}printf("%ld",s-q*n);}

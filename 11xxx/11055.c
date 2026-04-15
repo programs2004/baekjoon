@@ -1,0 +1,1 @@
+a[1000],b[1000],i,j,k;main(n){scanf("%d",&n);for(i=0;i<n;i++)scanf("%d",a+i);for(i=0;i<n;i++){for(j=k=0;j<i;j++)if(a[j]<a[i])k=fmax(k,b[j]);b[i]=k+a[i];}for(i=0;i<n;i++)k=fmax(k,b[i]);printf("%d",k);}

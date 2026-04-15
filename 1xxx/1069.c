@@ -1,0 +1,1 @@
+main(a,b,c,d){scanf("%d%d%d%d",&a,&b,&c,&d);double e=sqrt(a*a+b*b);a=e/c;printf("%.9f",fmin(fmin(fmin(a*c+a*d-e,fmax(++a,2)*d),a*d-a*c+e),e));}main(X,Y,D,T){scanf("%d%d%d%d",&X,&Y,&D,&T);double dist=sqrt(X*X+Y*Y);double ans=dist;int count=dist/D;ans=fmin(ans,count*(T-D)+dist);ans=fmin(ans,(D+T)*(count+1)-dist);ans=fmin(ans,fmax(count+1,2)*T);printf("%.13f",ans);}

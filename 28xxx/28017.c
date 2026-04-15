@@ -1,0 +1,1 @@
+a[501][500],i,j,k,ans=1e7;main(x,m,n){scanf("%d%d",&m,&n);for(i=1;i<=m;i++)for(j=0;j<n;j++){a[i][j]=1e7;scanf("%d",&x);for(k=0;k<n;k++)if(j!=k)a[i][j]=fmin(a[i][j],a[i-1][k]+x);if(i==m)ans=fmin(ans,a[i][j]);}printf("%d",ans);}

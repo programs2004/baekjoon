@@ -1,0 +1,1 @@
+a[10000],b[10],i,j,k,ans;f(x,y){return x>y?x:y;}main(m,n){scanf("%d%d",&m,&n);for(i=0;i<m;i++)scanf("%d",a+i);qsort(a,m,4,"\x8b\6+\7\xc3");for(i=0;i<m;i++){for(j=k=0;j<n;j++)k=b[k]>b[j]?j:k;b[k]+=a[i];}for(i=0;i<n;i++)ans=f(ans,b[i]);printf("%d",ans);}

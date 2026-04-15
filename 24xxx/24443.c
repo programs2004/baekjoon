@@ -1,0 +1,1 @@
+a['11'],b['11'];i,j,k,t;f(p,q){b[p]^=b[q]^(b[q]=b[p]);}g(p,q,r,s){f((p+q)/2,q);for(r=s=p;s<q;s++)b[q]<b[s]||f(r++,s);f(r,q);return(s=t+p+~r)?s>0?t=s,g(r+1,q):g(p,r-1):b[r];}main(n){for(scanf("%d",&n);i<=n;scanf("%d",a+i++));while(~scanf("%d%d%d",&i,&j,&k))i-1?a[j]^=a[k]^(a[k]=a[j]):scanf("%d",&t)&&memcpy(b,a,5e4)&&printf("%d ",g(j,k));}

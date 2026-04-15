@@ -1,0 +1,1 @@
+long s;a[100000][2],b[100001],c[100001],i;main(n){scanf("%d",&n);for(i=0;i<n;i++){scanf("%d%d",a+i,a[i]+1);b[a[i][0]]++;c[a[i][1]]++;}for(i=0;i<n;i++)s+=(b[a[i][0]]-1L)*(c[a[i][1]]-1L);printf("%ld",s);}

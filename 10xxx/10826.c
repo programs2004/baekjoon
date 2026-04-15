@@ -1,0 +1,1 @@
+char a[2091]="0",b[2091]="1",c[2091];sum(char*a,char*b,char*c){int k=0;while(*a||*b||k){k+=(*a?:48)+(*b?:48)-96;*c=k%10+48;k/=10;a++;b++;c++;}}rev(char*s){int m=strlen(s),n=m/2;while(n--)s[n]^=s[m+~n]^=s[n]^=s[m+~n];}main(n){scanf("%d",&n);while(n--){sum(a,b,c);strcpy(a,b);strcpy(b,c);}rev(a);printf("%s",a);}

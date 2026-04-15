@@ -1,0 +1,3 @@
+#include <ctype.h>
+#include <stdio.h>
+typedef struct{int num,idx;}pii;pii arr[200001];long sum[200001];int compare(const void*pa,const void*pb){pii a=*(pii*)pa;pii b=*(pii*)pb;return a.num-b.num?:a.idx-b.idx;}int scan(void){int c;while(isspace(c=getchar_unlocked()));int num=0;do{num*=10;num+=c-'0';}while(isdigit(c=getchar_unlocked()));return num;}int main(void){int n=scan();for(int i=1;i<=n;i++){int num=scan();sum[i]=num+sum[i-1];arr[i-1]=(pii){num,i};}qsort(arr,n,sizeof(pii),compare);long cnt=0;long max=0;for(int i=0,j=0;i<n;i++){if(arr[i].num!=arr[i+1].num){long cur=sum[arr[i].idx]-sum[arr[j].idx-1];j=i+1;if(max<cur)max=cur,cnt=0;if(max==cur)cnt++;}}printf("%ld %ld",max,cnt);}

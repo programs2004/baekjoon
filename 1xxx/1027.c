@@ -1,0 +1,1 @@
+double x,y;a[50],b[50],i,j,k;double f(i,j){return(a[i]-a[j])/(double)(i-j);}main(n){scanf("%d",&n);for(i=0;i<n;i++)scanf("%d",a+i);for(i=0;i<n-1;i++){x=f(i,i+1);b[i]++;b[i+1]++;for(j=i+2;j<n;j++){y=f(i,j);if(x<y){b[i]++;b[j]++;x=y;}}}for(i=0;i<n;i++)k=fmax(k,b[i]);printf("%d",k);}

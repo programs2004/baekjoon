@@ -1,0 +1,1 @@
+a[1<<20],i,n;f(x){return a[x]-x?a[x]=f(a[x]):x;}g(x,y){x=f(x);y=f(y);a[x<y?x:y]=x>y?x:y;}main(x,y,z){scanf("%d%*d",&n);for(i=1;i<=n;i++)a[i]=i;while(~scanf("%d%d%d",&x,&y,&z)){if(x)puts(f(y)-f(z)?"NO":"YES");else g(y,z);}}

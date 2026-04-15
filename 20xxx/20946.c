@@ -1,0 +1,1 @@
+long a[54],i,m,n;main(){scanf("%ld",&n);for(i=2;i*i<=n;i++)while(n%i==0){n=n/i;a[m++]=i;}if(n>1)a[m++]=n;if(m>1)for(i=0;i<m;i+=2){n=a[i]*a[i+1];if(i==m-3)n*=a[i+++2];printf("%ld ",n);}else puts("-1");}

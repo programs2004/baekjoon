@@ -1,0 +1,1 @@
+a['(('];m,n;f(p,q,r,s){r=a[p];s=a[q];a[p]^=s^(a[q]=r);--n||printf("%d %d",r<s?r:s,r>s?r:s);}g(p,q,r,s){for(r=s=p;s<q;s++)a[q]<a[s]||f(r++,s);r-q?f(r,q):0;(s=m+p+~r)?s>0?m=s,g(r+1,q):g(p,r-1):0;}main(i){for(scanf("%*d%d%d",&m,&n);~scanf("%d",a+i++););g(1,i-2);n>0&&puts("-1");}

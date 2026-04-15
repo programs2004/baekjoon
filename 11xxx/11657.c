@@ -1,0 +1,1 @@
+struct{int u,v,w}a[6000];long b[501],i,j,k;main(m,n,u,v,w){scanf("%d%*d",&n);for(i=2;i<=n;i++)b[i]=1e12;while(~scanf("%d%d%d",&a[k].u,&a[k].v,&a[k].w))k++;for(i=1;i<=n;i++)for(j=0;j<k;j++){u=a[j].u;v=a[j].v;w=a[j].w;if(b[u]<1e12&b[v]>b[u]+w){m=i!=n;b[v]=b[u]+w;}}if(m&n!=1)for(i=2;i<=n;i++)printf("%ld ",b[i]<1e12?b[i]:-1);else puts("-1");}

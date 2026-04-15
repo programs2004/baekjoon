@@ -1,0 +1,1 @@
+a,b;main(m,n){scanf("%d%d",&m,&n);a=m/8;m%=8;b=m/4;m%=4;if(n>=a*2+b+m)b+=a*2,a=0;if(n>=a+b*4+m)m+=b*4,b=0;n-=a+b+m;if(n<0)a=b=m=0;printf("%d",!!a+!!b+!!m?:-1);a&&printf(" %d 8",n);b&&printf(" %d 4",n+a);m&&printf(" %d 1",n+a+b);}

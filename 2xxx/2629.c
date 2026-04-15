@@ -1,0 +1,1 @@
+a[30],dp[31][55001],m,n;f(i,w){if(dp[i][w])return;dp[i][w]=1;if(i==n)return;f(i+1,w+a[i]);f(i+1,w);f(i+1,w-a[i]);}main(i,w){scanf("%d",&n);for(i=0;i<n;i++)scanf("%d",a+i);f(0,15000);for(scanf("%d",&m);m--;puts(dp[n][w+15000]?"Y":"N"))scanf("%d",&w);}

@@ -1,0 +1,1 @@
+int*a[32001],b[32001],c[32001],d[32001],j;f(u,i){if(c[u]++)return;for(i=0;i<b[u];i++)f(a[u][i]);d[j++]=u;}main(n,u,v,i){scanf("%d%*d",&n);for(i=1;i<=n;i++)a[i]=malloc(4);while(~scanf("%d%d",&u,&v)){a[u]=realloc(a[u],b[u]*4+4);a[u][b[u]++]=v;}for(i=1;i<=n;i++)f(i);while(j--)printf("%d ",d[j]);}

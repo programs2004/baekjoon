@@ -1,0 +1,1 @@
+long a[102][102]={1};b[101][101][2],i,j,k,p,q,r,s,t;main(m,n){scanf("%d%d%d",&m,&n,&k);while(k--){scanf("%d%d%d%d",&p,&q,&r,&s);if(p>r)t=p,p=r,r=t;if(q>s)t=q,q=s,s=t;b[p][q][s-q]=1;}for(i=0;i<=m;i++)for(j=0;j<=n;j++){if(!b[i][j][0])a[i+1][j]+=a[i][j];if(!b[i][j][1])a[i][j+1]+=a[i][j];}printf("%ld",a[m][n]);}

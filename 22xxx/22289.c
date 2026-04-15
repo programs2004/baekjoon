@@ -1,0 +1,3 @@
+#include <stdio.h>
+#include <stdint.h>
+char str[300001];__uint128_t A[18141],B[18141],C[36141];__uint128_t tmp,M=1e17;int read_int(__uint128_t arr[]){scanf("%s",str);long L=strlen(str),step=1,len=0;for(int i=L-1;i>=0;i--){if(step==M){len++;step=1;}arr[len]+=(str[i]-'0')*step;step*=10;}return len;}void write_int(__uint128_t x,int n){memset(str,'0',40);char*p=str+39;*p=0;do{*(--p)+=x%10;}while(x/=10);printf("%s",n?str-n+39:p);}int main(void){int m=read_int(A);int n=read_int(B);for(int i=0;i<=m;i++)for(int j=0;j<=n;j++)C[i+j]+=A[i]*B[j];for(int i=0;i<m+n;i++){tmp=C[i]/M;if(tmp>0){C[i+1]+=tmp;C[i]-=tmp*M;}}write_int(C[m+n],0);for(int i=m+n;i--;write_int(C[i],17));}

@@ -1,0 +1,1 @@
+char a[1001][1001],b[1001][1001];k,m,n;f(x,y,z){if(b[x][y])return k+=b[x][y]>0;z=a[x][y];b[x][y]=1;if(z=='U')f(x-1,y);if(z=='D')f(x+1,y);if(z=='L')f(x,y-1);if(z=='R')f(x,y+1);b[x][y]=-1;}main(i,j){scanf("%d%d ",&m,&n);for(i=0;i<m;i++)gets(a+i);for(i=0;i<m;i++)for(j=0;j<n;j++)f(i,j);printf("%d",k);}

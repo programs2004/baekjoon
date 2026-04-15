@@ -1,0 +1,1 @@
+double s;a[51][2],b[51],c[51],i,p,q;f(x,y){return pow(a[x][0]-a[y][0],2)+pow(a[x][1]-a[y][1],2);}main(m,n,k){scanf("%d%d%d",&m,&n,&k);for(i=0;i<=m;i++)scanf("%d%d",a+i,a[i]+1);b[q++]=0;c[0]=1;while(p<q){for(i=1;i<=m;i++)if(f(i,b[p])<=n*n&!c[i]){b[q++]=i;c[i]=c[b[p]]+1;}p++;}for(i=1;i<=m;i++)if(c[i])s+=pow(0.5,c[i]-2);printf("%f",k*s);}

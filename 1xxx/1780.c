@@ -1,0 +1,1 @@
+a[1<<23],b[3];i,m,n;f(p,q,r,s,t){m=a[p*n+q];for(i=r*r;i--;s&=m==a[(p+i/r)*n+q+i%r]);r/=3;b[m]+=s;for(t=9;t--;s||f(p+t/3*r,q+t%3*r,r,1));}main(){while(~scanf("%d",n?a+i++:&n));f(0,0,n,1);printf("%d %d %d",b[-1],*b,b[1]);}

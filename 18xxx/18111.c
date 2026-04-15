@@ -1,0 +1,1 @@
+a[1<<18];i,j,p,q,r,s,t=1e9;main(m,n,k){for(scanf("%d%d%d",&m,&n,&k);i++<m*n;scanf("%d",a+i));for(i=257;i--;(r=p+q*2)<t&p<=k+q?t=r,s=i:0)for(j=p=q=r=0;j++<m*n;r<0?p-=r:(q+=r))r=a[j]-i;printf("%d %d",t,s);}

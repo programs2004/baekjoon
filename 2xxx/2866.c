@@ -1,0 +1,1 @@
+char s[1000][1001],strcmp();i,j,k;main(m,n){scanf("%d%d",&m,&n);for(i=m;i--;)for(j=0;j<n;j++)scanf(" %c",s[j]+i);qsort(s,n,1001,strcmp);for(i=1;i<n;i++){for(j=0;j<m;j++)if(s[i][j]!=s[i-1][j])break;k=j>k?j:k;}printf("%d",m-k-1);}

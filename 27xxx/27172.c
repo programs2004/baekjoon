@@ -1,0 +1,1 @@
+a[100001],b[100001],c[1000001],i,j;main(n){scanf("%d",&n);for(i=1;i<=n;i++)scanf("%d",a+i),c[a[i]]=i;for(i=1;i<=n;i++)for(j=a[i]*2;j<=1e6;j+=a[i])if(c[j])b[c[j]]--,b[i]++;for(i=1;i<=n;i++)printf("%d ",b[i]);}

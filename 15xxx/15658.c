@@ -1,0 +1,1 @@
+a[11],b[4];n,p=-1e9,q=1e9;f(i,j,k){if(k-n)for(;i<4;i++)b[i]&&(b[i]--,f(0,i?i-1?i-2?j+a[k]:j-a[k]:j*a[k]:j/a[k],k+1),b[i]++);else p=p<j?j:p,q=q<j?q:j;}main(m){for(scanf("%d",&m);m--;scanf("%d",a+n++));for(m=4;m--;scanf("%d",b+m));f(0,*a,1);printf("%d %d",p,q);}

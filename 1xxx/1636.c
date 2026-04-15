@@ -1,0 +1,1 @@
+a[1<<17],m,n,p,q,r,s;f(x){n?f(x-=a[n--]),printf("%d ",x):0;}main(i){scanf("%d%d%d",&n,&p,&q);for(i=1;i<n;i++){scanf("%d%d",&r,&s);if(s<=p){m-=a[i]=s-p;p=q=s;}else if(q<=r){m+=a[i]=r-q;p=q=r;}else{p=p>r?p:r;q=q<s?q:s;}}printf("%d ",m);f(p);}

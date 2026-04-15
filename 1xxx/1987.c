@@ -1,0 +1,1 @@
+a[21][21],i,j,k,l,m,n;f(x,y,z,t){t=a[x][y]-65;if(x<1|y<1|m<x|n<y|z&(1<<t))return;k++;l=l>k?l:k;z|=1<<t;f(x+1,y,z);f(x,y+1,z);f(x-1,y,z);f(x,y-1,z);k--;}main(){scanf("%d%d",&m,&n);for(i=1;i<=m;i++)for(j=1;j<=n;j++)scanf(" %c",a[i]+j);f(1,1,0);printf("%d",l);}

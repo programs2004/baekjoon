@@ -1,0 +1,1 @@
+long i,m,n,ans;a[1<<18];long f(long x,long y){return x>y?x:y;}main(){scanf("%d%ld",&m,&n);for(i=0;i<m;i++)scanf("%d",a+i);qsort(a,m,4,"\x8b\7+\6\xc3");for(i=1;i<m;i++)ans=f(ans,*a*i+a[i]*(m-i));printf("%ld",(n+ans-1)/ans);}

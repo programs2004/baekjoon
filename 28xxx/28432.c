@@ -1,0 +1,1 @@
+char a[100][11],b[100][11];i,j,k,flag;main(m,n){scanf("%d",&m);for(i=0;i<m;i++){scanf("%s",a+i);if(!strcmp(a+i,"?"))k=i;}scanf("%d",&n);for(i=0;i<n;i++)scanf("%s",b[i]);for(i=0;i<n;i++){flag=1;for(j=0;j<m;j++)if(!strcmp(a[j],b[i]))flag=0;if(k>0&&a[k-1][strlen(a[k-1])-1]!=b[i][0])flag=0;if(k<m-1&&a[k+1][0]!=b[i][strlen(b[i])-1])flag=0;if(flag==1){printf("%s",b[i]);break;}}}

@@ -1,0 +1,1 @@
+a[1<<18][2],i,j;c(int*x,int*y){return*x-*y?:x[1]-y[1];}main(m,n){scanf("%d",&m);while(m--){scanf("%d",&n);for(i=0;i<n;i++)scanf("%d%d",a+i,a[i]+1);qsort(a,n,8,c);for(j=1;j<n;j++)if(a[j][0]!=a[j-1][0])break;for(i=0;i<n;i++)if(a[i][1]!=a[i%j][1])break;puts(i<n?"NOT BALANCED":"BALANCED");}}

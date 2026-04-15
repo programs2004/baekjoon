@@ -1,0 +1,1 @@
+char a[1<<17],b[128];i,j,k;main(m,n){scanf("%s%d",a,&m);for(i=0;i<128;i++)b[i]=i;while(m--){scanf("%d",&n);if(n<2){scanf("%s%s",&j,&k);for(i=0;i<128;i++)if(b[i]==j)b[i]=k;}else{for(i=0;j=a[i];i++)putchar(b[j]);puts("");}}}

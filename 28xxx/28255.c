@@ -1,0 +1,1 @@
+char a[1001];f(s,e,i){for(i=0;i<e-s;i++)if(a[s+i]!=a[e-i-1])return 0;return 1;}main(i,x,m,n){scanf("%d",&x);for(i=0;i<x;i++){scanf("%s",a);n=strlen(a);m=(n-1)/3+1;if(n==m*3)printf("%d ",f(0,m*2)&!strncmp(a,a+m*2,m));if(n==m*3-1)printf("%d ",f(0,m*2-1)&!strncmp(a,a+m*2-1,m)|f(0,m*2)&!strncmp(a+1,a+m*2,m-1));if(n==m*3-2)printf("%d ",f(0,m*2-1)&!strncmp(a+1,a+m*2-1,m-1));}}

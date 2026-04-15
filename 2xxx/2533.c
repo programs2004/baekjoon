@@ -1,0 +1,1 @@
+int*a[1<<20],b[1<<20],c[1<<20][2];f(u,p,v,i){c[u][0]+=1;for(i=0;i<b[u];i++){v=a[u][i];if(v!=p){f(v,u);c[u][1]+=c[v][0];c[u][0]+=fmin(c[v][0],c[v][1]);}}}main(u,v){scanf("%*d");while(~scanf("%d%d",&u,&v)){a[u]=realloc(a[u],b[u]*4+4);a[v]=realloc(a[v],b[v]*4+4);a[u][b[u]++]=v;a[v][b[v]++]=u;}f(1,0);printf("%.f",fmin(c[1][0],c[1][1]));}

@@ -1,0 +1,1 @@
+char a[3001],b[1<<22];c[123],i,j,k;main(m,n){scanf("%d%d%s%s",&m,&n,a,b);for(i=0;i<m;i++)c[a[i]]++;for(i=0;i<n;i++){c[b[i]]--;if(m<=i)c[b[i-m]]++;for(j=123;j--;)if(c[j])break;if(j<0)k++;}printf("%d",k);}

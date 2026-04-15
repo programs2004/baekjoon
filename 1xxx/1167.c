@@ -1,0 +1,1 @@
+int*a[1<<17],b[1<<17],c[1<<17],n=2e4,u,w;f(p,q,r,s){for(r=c[w<q?w=q,u=p:p]++;r++<b[p];c[s/n]||f(s/n,q+s%n))s=a[p][r];c[p]--;}main(v){while(~scanf("%d%d",&v,&w))!u|v<0?u=w:(b[u][a[u]=realloc(a[u],++b[u]*8)]=v*n+w);f(1,0);f(u,0);printf("%d",w);}

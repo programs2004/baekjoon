@@ -1,0 +1,1 @@
+a[6][6],n,x=-1e6,y=1e6;f(p,q,r,s,t){if(p>n|q>n)return;t=a[p][q]-48;if(r<0){if(r==-5)s+=t;if(r==-3)s-=t;if(r==-6)s*=t;}if(p+q==n*2){x=x>s?x:s;y=y<s?y:s;}f(p+1,q,t,s);f(p,q+1,t,s);}main(i,j){scanf("%d",&n);for(i=1;i<=n;i++)for(j=1;j<=n;j++)scanf(" %c",a[i]+j);f(1,1,-5,0);printf("%d %d",x,y);}

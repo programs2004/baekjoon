@@ -1,0 +1,1 @@
+a[1<<18],i,ans,sum=-1e9,max=-1e9;main(m,n){scanf("%d",&m);for(i=0;i<m;i++)scanf("%d",a+i);for(i=0;i<m;i++){scanf("%d",&n);if(n){ans+=a[i];a[i]*=-1;}sum=fmax(a[i],sum+a[i]);max=fmax(max,sum);}printf("%d",ans+max);}

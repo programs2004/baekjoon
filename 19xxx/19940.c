@@ -1,0 +1,1 @@
+a,b,c,d,e,f;main(m,n){scanf("%d",&m);while(m--){scanf("%d",&n);b=c=d=e=0;a=n/60;n%=60;f=n%10;if(n<36){b=n/10;if(f>5)b++,e=10-f;else d=f;}else{a++;c=5-n/10;if(f<5)c++,d=f;else e=10-f;}printf("%d %d %d %d %d ",a,b,c,d,e);}}

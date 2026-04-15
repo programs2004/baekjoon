@@ -1,0 +1,3 @@
+#include <stdio.h>
+#include <string.h>
+char num[15][51];long dp[1<<15][100];long len[15],rem[15],pow[51];int div(char*s,int q){int r=0;for(int i=0;s[i];i++){r*=10;r+=s[i]-'0';r%=q;}return r;}long gcd(long m,long n){return n?gcd(n,m%n):m;}int main(void){int N,M;scanf("%d",&N);for(int i=0;i<N;i++)scanf("%s",num[i]);scanf("%d",&M);for(int i=0;i<N;i++)len[i]=strlen(num[i]);for(int i=0;i<N;i++)rem[i]=div(num[i],M);pow[0]=1;for(int i=1;i<=50;i++)pow[i]=(pow[i-1]*10)%M;dp[0][0]=1;for(int i=0;i<(1<<N);i++)for(int j=0;j<N;j++)if((i&(1<<j))==0)for(int k=0;k<M;k++)dp[i|(1<<j)][(k*pow[len[j]]+rem[j])%M]+=dp[i][k];long m=dp[(1<<N)-1][0];long n=1;for(int i=1;i<=N;i++)n*=i;long g=gcd(m,n);printf("%ld/%ld",m/g,n/g);return 0;}

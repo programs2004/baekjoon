@@ -1,0 +1,1 @@
+long a[501][501],i,j,k,m,n;main(u,v,w){scanf("%d%*d",&n);for(i=1;i<=n;i++)for(j=1;j<=n;j++)m=a[i][j]=1e10;while(~scanf("%d%d%d",&u,&v,&w))a[u][v]=w;for(k=1;k<=n;k++)for(i=1;i<=n;i++)for(j=1;j<=n;j++)a[i][j]=fmin(a[i][j],a[i][k]+a[k][j]);for(i=1;i<=n;i++)m=fmin(m,a[i][i]);printf("%d",m<1e10?m:-1);}

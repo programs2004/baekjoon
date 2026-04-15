@@ -1,0 +1,1 @@
+a[1<<17],b[1<<17][2],i;main(m,n,k){scanf("%d%d%d",&m,&n,&k);for(i=1;i<=m;i++)scanf("%d",a+i);for(i=m;i;i--)a[i]+=a[i+1];for(i=0;i<k;i++)scanf("%d",b[i]+1);for(i=0;i<k;i++)b[i][0]=a[b[i][1]]-a[b[i+1][1]];qsort(b,k,8,"\x8b\6+\7\xc3");qsort(*b+1,n,8,"\x8b\7+\6\xc3");for(i=0;i<n;i++)printf("%d ",b[i][1]);}

@@ -1,0 +1,1 @@
+a[1<<17][2],b[1<<17],i,j,k;f(x,y){b[x]^=b[y]^=b[x]^=b[y];}g(x,y){b[x]<b[y=x/2]&x>1?f(x,y),g(y):0;}h(x,y){b[x]>b[y+=b[y=x*2]>b[y+1]&y+1<j]&y<j?f(x,y),h(y):0;}main(n){scanf("%d",&n);for(i=0;i<n;i++)scanf("%d%d",a+i,a[i]+1);qsort(a,n,8,"\x8b\7+\6\xc3");for(i=0;i<n;i++){j&&b[1]<=a[i][0]?f(1,j),h(1),j--:k++;b[++j]=a[i][1];g(j);}printf("%d",k);}

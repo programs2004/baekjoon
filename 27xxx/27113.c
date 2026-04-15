@@ -1,0 +1,1 @@
+a,b,c,d,e,x,m,n;main(){while(~scanf("%d",&n+!m+!x))if(n){scanf("%d%s",&a,&b);n<2?c=a,d=b:scanf("%d%s",&c,&d);b&=2;b|=d>80;if(b==1&e<a)e=a;if(!b|b==2&a<e+2)e=e>c?e:c;if(b==1&e+2>c|b==3&e+2>a)e=m;}puts(e<m?"YES":"NO");}

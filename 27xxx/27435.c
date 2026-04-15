@@ -1,0 +1,1 @@
+f(long a[][3],long b[][3]){long i,j,k,c[3][3]={};for(i=0;i<3;i++)for(j=0;j<3;j++)for(k=0;k<3;k++)c[i][j]=(c[i][j]+a[i][k]*b[k][j])%998244353;memcpy(a,c,72);}main(m){scanf("%d",&m);while(m--){long n,a[][3]={{0,1,1},{1,0,0},{0,1,0}},b[][3]={{1,0,0},{0,1,0},{0,0,1}};scanf("%ld",&n);while(n){if(n&1)f(b,a);f(a,a);n/=2;}printf("%ld ",b[0][1]);}}

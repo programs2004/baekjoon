@@ -1,0 +1,1 @@
+char a[101],b[101],i,j;main(m,n){scanf("%s%n%s%n",a,&m,b,&n);n+=~m;for(i=0;i<n;i++)a[i+m-n]+=b[i]-48;for(i=0;i<m;i++){a[i]-=48;if(a[i]%2)a[i+1]+=10;a[i]/=2;a[i]+=48;}for(i=m;i--;)if(a[i]>57){a[i-1]++;a[i]-=10;}while(a[j]==48)j++;printf("%s ",a+j);for(i=0;i<n;i++)a[i+m-n]-=b[i]-48;for(i=m;i--;)if(a[i]<48){a[i-1]--;a[i]+=10;}while(a[j]==48)j++;printf("%s",a+j);}

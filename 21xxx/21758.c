@@ -1,0 +1,1 @@
+a[1<<17],b[1<<17],i;f(x,y){return x>y?x:y;}main(m,n){scanf("%d",&n);for(i=1;i<=n;i++){scanf("%d",a+i);b[i]=a[i]+b[i-1];}for(i=2;i<n;i++){m=f(m,b[n-1]+b[i-1]-a[i]);m=f(m,b[i]-b[1]+b[n-1]-b[i-1]);m=f(m,b[n]-b[1]+b[n]-b[i]-a[i]);}printf("%d",m);}

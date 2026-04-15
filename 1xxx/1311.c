@@ -1,0 +1,1 @@
+a[20][20],b[20][1<<20],n;f(x,y,m,i){if(x==n)return 0;if(b[x][y])return b[x][y];m=1e6;for(i=0;i<n;i++)if(!(y&(1<<i)))m=fmin(m,a[x][i]+f(x+1,y|(1<<i)));return b[x][y]=m;}main(i,j){scanf("%d",&n);for(i=0;i<n;i++)for(j=0;j<n;j++)scanf("%d",a[i]+j);printf("%d",f(0,0));}

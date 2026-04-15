@@ -1,0 +1,1 @@
+a[102][102],i,j,k;main(m,n){for(gets(&m);~scanf("%d%d",&m,&n);)for(i=10;i--;)for(j=10;j--;)a[m+i][n+j]=1;for(i=1;i<=100;i++)for(j=1;j<=100;j++)if(a[i][j])k+=!a[i-1][j]+!a[i][j-1]+!a[i+1][j]+!a[i][j+1];printf("%d",k);}

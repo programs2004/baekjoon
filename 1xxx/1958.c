@@ -1,0 +1,1 @@
+char a[101],b[101],c[101];d[101][101][101],i,j;main(k){for(gets(a+1),gets(b+1),gets(c+1);a[++i];)for(j=0;b[++j];)for(k=0;c[++k];)d[i][j][k]=a[i]==b[j]&&b[j]==c[k]?d[i-1][j-1][k-1]+1:fmax(fmax(d[i-1][j][k],d[i][j-1][k]),d[i][j][k-1]);printf("%d",d[i-1][j-1][k-1]);}

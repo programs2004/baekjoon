@@ -1,0 +1,1 @@
+a[1001][1001],b[1001][1001],m,n,k=1e9+7;f(x,y){if(x==m&y==n)return 1;if(x<1|y<1|x>m|y>n|a[x][y])return 0;if(b[x][y]+1)return b[x][y];return b[x][y]=((f(x,y+1)+f(x+1,y))%k+f(y%2?x-1:x+1,y+1))%k;}main(x,y){memset(b,-1,sizeof b);scanf("%d%d%*d",&m,&n);while(~scanf("%d%d",&x,&y))a[x][y]=1;printf("%d",f(1,1));}

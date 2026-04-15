@@ -1,0 +1,1 @@
+char a[41],b[41],ans[41];dp[41][41],i,j,k;main(m,n){scanf("%s%s",a,b);m=strlen(a);n=strlen(b);for(i=1;i<=m;i++)for(j=1;j<=n;j++)if(a[i-1]==b[j-1])dp[i][j]=dp[i-1][j-1]+1;else dp[i][j]=fmax(dp[i][j-1],dp[i-1][j]);while(dp[m][n]){if(dp[m][n]==dp[m-1][n])m--;else if(dp[m][n]==dp[m][n-1])n--;else{ans[k++]=a[m-1];m--;n--;}}while(k--)putchar(ans[k]);}

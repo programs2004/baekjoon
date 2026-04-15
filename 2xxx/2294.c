@@ -1,0 +1,1 @@
+a[100],b[100001],i,j;main(m,n){scanf("%d%d",&m,&n);for(i=0;i<m;i++)scanf("%d",a+i);for(i=1;i<=n;i++)b[i]=1e6;for(i=0;i<m;i++)for(j=1;j<=n;j++)if(j-a[i]>=0)b[j]=fmin(b[j],b[j-a[i]]+1);printf("%d",b[n]<1e6?b[n]:-1);}

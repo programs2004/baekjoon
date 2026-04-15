@@ -1,0 +1,157 @@
+get A
+get X
+shl A 1
+or A X
+get X
+shl A 1
+or A X
+get X
+shl A 1
+or A X
+get X
+shl A 1
+or A X
+get X
+shl A 1
+or A X
+get X
+shl A 1
+or A X
+get X
+shl A 1
+or A X
+get B
+get X
+shl B 1
+or B X
+get X
+shl B 1
+or B X
+get X
+shl B 1
+or B X
+get X
+shl B 1
+or B X
+get X
+shl B 1
+or B X
+get X
+shl B 1
+or B X
+get X
+shl B 1
+or B X
+get C
+get X
+shl C 1
+or C X
+get X
+shl C 1
+or C X
+or D A
+or D B
+or E B
+or E C
+or F C
+or F A
+or G D
+or G C
+or H A
+and H B
+or I B
+and I C
+or J C
+and J A
+or K H
+and K C
+or L H
+or L I
+or L J
+or M L
+not M
+and G M
+or K G
+not K
+and L K
+and M K
+and D G
+and H L
+or D H
+or D M
+and E G
+and I L
+or E I
+or E M
+and F G
+and J L
+or F J
+or F M
+or X E
+shr X 7
+put X
+or X E
+shr X 6
+and X 1
+put X
+or X E
+shr X 5
+and X 1
+put X
+or X E
+shr X 4
+and X 1
+put X
+or X E
+shr X 3
+and X 1
+put X
+or X E
+shr X 2
+and X 1
+put X
+or X E
+shr X 1
+and X 1
+put X
+and E 1
+put E
+or X F
+shr X 7
+put X
+or X F
+shr X 6
+and X 1
+put X
+or X F
+shr X 5
+and X 1
+put X
+or X F
+shr X 4
+and X 1
+put X
+or X F
+shr X 3
+and X 1
+put X
+or X F
+shr X 2
+and X 1
+put X
+or X F
+shr X 1
+and X 1
+put X
+and F 1
+put F
+or X D
+shr X 2
+and X 1
+put X
+or X D
+shr X 1
+and X 1
+put X
+and D 1
+put D

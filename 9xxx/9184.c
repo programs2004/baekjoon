@@ -1,0 +1,1 @@
+w[21][21][21];f(a,b,c){return a<1|b<1|c<1?:a>20|b>20|c>20?f(20,20,20):w[a][b][c]?:(w[a][b][c]=a<b&b<c?f(a,b,c-1)+f(a,--b,c-1)-f(a,b,c):f(--a,b,c)+f(a,b-1,c)+f(a,b,c-1)-f(a++,b-1,c-1));}main(a,b,c){for(;~scanf("%d%d%d",&a,&b,&c),a+1||b+1||c+1;printf("w(%d, %d, %d) = %d ",a,b,c,f(a,b,c)));}

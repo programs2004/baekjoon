@@ -1,0 +1,3 @@
+#include <stdio.h>
+#include <stdlib.h>
+int dp[1000001];int arr[1000001];int min(int x,int y){return x<y?x:y;}int compare(int*x,int*y){return*y-*x;}int read_int(void){char c;while(isspace(c=getchar_unlocked()));int num=0;do{num*=10;num+=c-'0';}while(isdigit(c=getchar_unlocked()));return num;}void solve(void){int N=read_int();for(int i=1;i<=N;i++)arr[i]=read_int();qsort(&arr[1],N,sizeof(int),compare);int sum=0;for(int i=1;i<=N;i++){if(i&1)sum+=arr[i];else sum-=arr[i];dp[i]=sum;}for(int i=1;i<=N;i++){int tmp=dp[i-1]*2-dp[N];if(i&1)tmp+=arr[i];else tmp-=arr[i];sum=min(sum,tmp);}printf("%d\n",sum);}int main(void){int T=read_int();while(T--)solve();}

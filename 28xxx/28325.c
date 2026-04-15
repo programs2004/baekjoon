@@ -1,0 +1,1 @@
+long a[250001],dp[250001][2],i,sum;long max(long x,long y){return x>y?x:y;}main(n){scanf("%d",&n);for(i=1;i<=n;i++){scanf("%ld",a+i);sum+=a[i];}if(!a[1])dp[1][1]=1;for(i=2;i<=n;i++){dp[i][0]=dp[i-1][0];dp[i][1]=dp[i-1][1];if(!a[i]){dp[i][0]=max(dp[i][0],dp[i-2][0]+1);if(i<n)dp[i][1]=max(dp[i][1],dp[i-2][1]+1);}}printf("%ld",sum+max(dp[n][0],dp[n][1]));}

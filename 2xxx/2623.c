@@ -1,0 +1,1 @@
+a[1001][1001],b[1001],c[1001],m,n,i,j,k;f(u,v){if(b[u]){k|=b[u]>0;return;}b[u]=1;for(v=1;v<=n;v++)if(a[u][v])f(v);b[u]=-1;c[j++]=u;}main(u,v,w){scanf("%d%d",&n,&m);while(m--){scanf("%d",&w);if(!w)continue;scanf("%d",&u);while(--w){scanf("%d",&v);a[u][v]=1;u=v;}}for(i=1;i<=n;i++)f(i);if(k)puts("0");else while(j--)printf("%d ",c[j]);}

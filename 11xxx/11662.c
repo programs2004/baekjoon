@@ -1,0 +1,1 @@
+double t,x1,y1,x2,y2;main(a,b,c,ax,ay,bx,by,cx,cy,dx,dy){scanf("%d%d%d%d%d%d%d%d",&ax,&ay,&bx,&by,&cx,&cy,&dx,&dy);bx-=ax,by-=ay,dx-=cx,dy-=cy;a=dx-bx,b=dy-by;if(c=a*a+b*b)t=-((cx-ax)*a+(cy-ay)*b)/(double)c;t=fmax(t,0.0);t=fmin(t,1.0);x1=ax+bx*t,y1=ay+by*t;x2=cx+dx*t,y2=cy+dy*t;printf("%.10f",sqrt(pow(x1-x2,2)+pow(y1-y2,2)));}

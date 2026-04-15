@@ -1,0 +1,7 @@
+push 1;input
+print;jump 7
+pop;*
+push -1
+input;dup
+jump 4
+push 0;jump 2

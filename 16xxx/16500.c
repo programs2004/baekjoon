@@ -1,0 +1,1 @@
+char a[101],b[100][101],c[101]={1};i,j,k;main(m,n){scanf("%s%n%d",&a,&m,&n);for(i=0;i<n;i++)scanf("%s",b+i);for(i=0;i<m;i++)for(j=0;j<n&c[i];j++){for(k=0;b[j][k];k++)if(a[i+k]!=b[j][k])break;if(!b[j][k])c[i+k]=1;}printf("%d",c[m]);}

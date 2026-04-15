@@ -1,0 +1,1 @@
+long n,a[]={1,0,0,1},b[]={1,1,1};i,j,k=1e9+7;f(long*p){long c[4]={};for(i=8;i--;c[j=i/2]+=b[i%2*2+j%2]*p[i%2+j-j%2]%k);memcpy(p,c,32);}main(){for(scanf("%ld",&n);n;n/=2)n%2&&f(a),f(b);printf("%d ",a[1]%k);}

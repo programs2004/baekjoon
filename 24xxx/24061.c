@@ -1,0 +1,1 @@
+a[1<<19],b[1<<19];i,j,k,l;f(p,q,r){if(p<q){f(p,r=(p+q)/2);f(r+1,q);for(i=k=p,j=r+1;r/i&&q/j;b[k++]=a[i]<a[j]?a[i++]:a[j++]);while(r/i)b[k++]=a[i++];while(q/j)b[k++]=a[j++];for(;q/p;p++)if(a[p]=b[p],!--*a)while(l++<a[-1])printf("%d ",a[l]);}}main(n){while(~scanf("%d",a-n))n--;f(1,~n);*a>0&&puts("-1");}

@@ -1,0 +1,1 @@
+a[10000],i,ans;main(m,n){scanf("%d%d",&m,&n);for(i=0;i<m;i++)scanf("%d",a+i);qsort(a,m,4,"\x8b\6+\7\xc3");for(i=0;i<m-1;i++)a[i]-=a[i+1];qsort(a,m-1,4,"\x8b\6+\7\xc3");for(i=n;i<m;i++)ans+=a[i-1];printf("%d",ans);}

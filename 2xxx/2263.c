@@ -1,0 +1,1 @@
+a[1<<17],b[1<<17],i,j;f(p,q,r,s,t){q/p&&s/r?printf("%d ",b[s]),t=a[b[s]],f(p,t-1,r,r+t-p-1),f(t+1,q,r+t-p,s-1):0;}main(m,n){for(scanf("%d",&m);i++<m;a[n]=i)scanf("%d",&n);while(~scanf("%d",++j+b));f(1,m,1,m);}

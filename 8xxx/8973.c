@@ -1,0 +1,1 @@
+a[2000],b[2000],i,j,k,p,q,r=-2e9;main(m,n){scanf("%d",&n);for(i=0;i<n;i++)scanf("%d",a+i);for(i=0;i<n;i++)scanf("%d",b+i);for(i=0;i<n;i++)for(j=0;i+j<n;j++){for(m=k=0;k<n-i-j;k++)m+=a[k+i]*b[n-j-k-1];if(r<m)r=m,p=i,q=j;}printf("%d %d %d",p,q,r);}

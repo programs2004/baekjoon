@@ -1,0 +1,1 @@
+char a[3001],b[3001];c[1001][1001],i,j;main(m,n){scanf("%s%s",a,b);m=strlen(a)/3;n=strlen(b)/3;for(i=0;i<m;i++)for(j=0;j<n;j++)c[i+1][j+1]=strncmp(a+i*3,b+j*3,3)?fmax(c[i][j+1],c[i+1][j]):c[i][j]+1;printf("%d",c[m][n]);}

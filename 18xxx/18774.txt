@@ -1,0 +1,46 @@
+get A
+or A 2
+get B
+shl A 1
+or A B
+get B
+shl A 1
+or A B
+get B
+shl A 1
+or A B
+get B
+shl A 1
+or A B
+get B
+shl A 1
+or A B
+get B
+shl A 1
+or A B
+not A
+or B A
+shr B 6
+put B
+or B A
+shr B 5
+and B 1
+put B
+or B A
+shr B 4
+and B 1
+put B
+or B A
+shr B 3
+and B 1
+put B
+or B A
+shr B 2
+and B 1
+put B
+or B A
+shr B 1
+and B 1
+put B
+and A 1
+put A

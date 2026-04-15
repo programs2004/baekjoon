@@ -1,0 +1,1 @@
+char a[1<<17];i,j;f(x,y){for(;x<y;x++,y--)if(a[x]!=a[y])return 1;return 0;}main(n){scanf("%d",&n);while(n--){scanf("%s%n",a,&j);j-=2;for(i=0;i<j;i++,j--)if(a[i]!=a[j])break;puts(i<j?f(i,j-1)&f(i+1,j)?"2":"1":"0");}}

@@ -1,0 +1,1 @@
+a[500000],i,j,k;f(x){return a[x]-x?a[x]=f(a[x]):x;}g(x,y){a[f(x)]=f(y);}main(m,n,u,v){scanf("%d%d",&m,&n);for(i=m;i--;a[i]=i);while(~scanf("%d%d",&u,&v)){j++;if(f(u)==f(v)){k=j;break;}g(u,v);}printf("%d",k);}

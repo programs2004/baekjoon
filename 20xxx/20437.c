@@ -1,0 +1,1 @@
+char c,s[10001];a[128][10001],i,j,k,x,y;main(m,n){scanf("%d",&m);while(m--){int b[128]={};scanf("%s%d",s,&n);for(i=0;c=s[i];i++)a[c][b[c]++]=i;x=1e4;y=0;for(i=97;i<123;i++)for(j=n;j<=b[i];j++){k=a[i][j-1]-a[i][j-n]+1;x=fmin(x,k);y=fmax(y,k);}printf(y?"%d %d ":"-1 ",x,y);}}

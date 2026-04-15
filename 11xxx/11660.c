@@ -1,0 +1,1 @@
+a[1025][1025];i,j;main(m,n){for(scanf("%d%*d",&m);i<m;j=++j<m?j:!++i)scanf("%d",&n),a[i+1][j+1]=n+a[i][j+1]+a[i+1][j]-a[i][j];for(;~scanf("%d%d%d%d",&i,&j,&m,&n);)printf("%d ",a[m][n]-a[m][--j]-a[--i][n]+a[i][j]);}

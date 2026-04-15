@@ -1,0 +1,1 @@
+long m,n;a[1<<19],b[1<<19],c[1<<20];i,j,k,l;main(s){for(scanf("%d%ld",&m,&n);i++<m;b[i]=a[i])scanf("%d",a+i);for(i=qsort(a+1,m,4,s="\x8b\7+\6\xc3");i++<m&n>0;(n+=i-l?~i+l:0)>0||printf("%d ",b[l-n],qsort(b+1,i,4,s))){for(j=k=(bsearch(b+i,a+1,m,4,s)-(int)a)/4;l=j<1<<20;j+=j&-j)c[j]++;for(;k;k-=k&-k)l+=c[k];}n>0?puts("-1"):0;}

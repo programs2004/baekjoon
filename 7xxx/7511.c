@@ -1,0 +1,1 @@
+a[1<<20],i,j,k;f(x){return a[x]-x?a[x]=f(a[x]):x;}g(x,y){x=f(x);y=f(y);a[x<y?x:y]=x>y?x:y;}main(m,n,u,v){scanf("%d",&m);for(i=1;i<=m;i++){scanf("%d%d",&n,&k);for(j=1;j<=n;j++)a[j]=j;for(j=0;j<k;j++){scanf("%d%d",&u,&v);g(u,v);}scanf("%d",&k);printf("Scenario %d:\n",i);for(j=0;j<k;j++){scanf("%d%d",&u,&v);printf("%d\n",f(u)==f(v));}puts("");}}

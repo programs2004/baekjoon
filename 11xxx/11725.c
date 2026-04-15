@@ -1,0 +1,1 @@
+a[1<<18][2],b[1<<17],c[1<<17];i;f(i,j,k){for(j=b[i];j<b[i+1];c[k=a[j++][1]]||f(k,c[k]=i));}main(n){for(gets(a);~scanf("%d%d",a+i,a[i]+1);a[i++][0]=a[i-1][1])a[++i][1]=a[i][0];for(qsort(a,b[n=i/2+2]=i,8,"\x8b\7+\6\xc3");i--;b[a[i][0]]=i);for(f(i=1);++i<n;printf("%d ",c[i]));}

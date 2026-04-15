@@ -1,0 +1,1 @@
+a[2001][2001];i,j,k,p,q;main(m,n){for(scanf("%d%d%d",&m,&n,&k);~scanf(" %c",&p);j=++j<n?j:!++i)q=(i+j)%2,a[i+1][j+1]+=a[i][j+1]+a[i+1][j]-a[i][j]+(p-66|q&&p-87|--q);for(p=k*k;i/k;j=n<++j+k?!i--:j)p=fmin(k*k-q,fmin(p,q=a[i][j+k]+a[i-k][j]-a[i-k][j+k]-a[i][j]));printf("%d ",p);}

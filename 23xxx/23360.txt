@@ -1,0 +1,5 @@
+>a 2 >b 256 >c
+:1 <a <b % >d Zd2 <b 1 + >b Ebc3 J1
+:2 <a <b / >a Pb J1
+:3 Gba4 Pa
+:4

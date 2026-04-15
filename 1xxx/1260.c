@@ -1,0 +1,1 @@
+a[1001][1001],b[999],c[999],d[999];n,p;f(i,j){printf("%d ",i);for(j=b[i]++;j++<n;b[j]||a[i][j]&&f(j));}main(q,i,j){for(scanf("%d%*d%d",&n,d);~scanf("%d%d",&i,&j);a[i][j]=a[j][i]=1);f(*d);puts("");for(c[*d]++;p<q;)for(j=!printf("%d ",i=d[p++]);j++<n;c[j]||a[i][j]&&c[d[q++]=j]++);}

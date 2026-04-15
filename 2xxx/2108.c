@@ -1,0 +1,1 @@
+a[1<<19],b[8002];i,j,k,s,n;main(m){for(gets(a);~scanf("%d",&m);b[m+4001]++)s+=a[n++]=m;for(qsort(a,n,4,"\x8b\7+\6\xc3");i++<8001;b[j]<b[i]?j=i:0);for(i=j;!k&&i++<8001;b[i]==b[j]?k=j=i:0);printf("%d %d %d %d",(int)round(s*1./n),a[n/2],j-4001,a[n-1]-*a);}

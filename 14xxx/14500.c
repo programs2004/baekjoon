@@ -1,0 +1,1 @@
+a[1<<18],i,j,k,l,n,m;f(u,v,i){l=l<k?k:l;for(i=j++&4;i<3;(c+k)%m|i++>1&&v>=0?k-=a[v]*=-1,f(v),j%3||f(u),k-=a[v]*=-1:0)v=u+(i>1?n:!i-i);j--;}main(){while(~scanf("%d",n?a+i++:&n+!m));while(i--)f(i);printf("%d",l);}

@@ -1,0 +1,1 @@
+a[1<<17][10],b[1<<17][10],i,j,k,ans;main(m,n){scanf("%d%d",&m,&n);for(i=0;i<n;i++)for(j=1;j<=m;j++)scanf("%d",a[j]+i);for(i=1;i<=m;i++)for(j=0;j<n;j++)for(k=0;k<n;k++)b[i][j]=fmax(b[i][j],a[i][j]/(i==1|j!=k?1:2)+b[i-1][k]);for(i=0;i<n;i++)ans=fmax(ans,b[m][i]);printf("%d",ans);}

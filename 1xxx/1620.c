@@ -1,0 +1,1 @@
+struct{int x[6],y;}a[1<<17],b[1<<17];i,strcmp();main(m,n){for(m=atoi(gets(a));i++<m;b[i]=a[a[i].y=i])gets(a+i);for(qsort(b,i,28,m=strcmp);gets(a);n?puts(a+n):printf("%d ",b[(bsearch(a,b,i,28,m)-(int)b)/28].y))n=atoi(a);}

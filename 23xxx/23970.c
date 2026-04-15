@@ -1,0 +1,1 @@
+a['(('],b['(('];i,j,k;main(m,n){for(scanf("%d",&n);i++<n;scanf("%d",a+i));for(;~scanf("%d",++j+b);m=k==n)k+=a[j]==b[j];for(i=n;--i;)for(j=0;j++<i;)if((k=a[j+1])<a[j]?a[j]^=k^(a[j+1]=a[j]),b[j]==k:0)for(k=n;k--&&a[k]==b[k];m|=!k);putchar(m|48);}

@@ -1,0 +1,1 @@
+double a[1002][2];b[1002],c[1002],i,m,n,p,q,v;double f(x,y){return sqrt(pow(a[x][0]-a[y][0],2)+pow(a[x][1]-a[y][1],2));}bfs(){b[q++]=0;c[0]=1;while(p<q){for(i=0;i<n;i++)if(f(i,b[p])<m*v*60&!c[i]){b[q++]=i;c[i]=c[b[p]]+1;}p++;}return c[1];}main(x){scanf("%d%d",&v,&m);while(~scanf("%lf%lf",a+n,a[n]+1))n++;x=bfs();printf(x?"Yes, visiting %d other holes.":"No.",x-2);}

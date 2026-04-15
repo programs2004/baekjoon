@@ -1,0 +1,1 @@
+a[501],dp[501][501],i,j,k,s,e;main(x,m,n){scanf("%d",&x);while(x--){scanf("%d",&n);for(i=1;i<=n;i++){scanf("%d",a+i);a[i]+=a[i-1];}for(i=1;i<=n;i++)dp[i][i]=0;for(j=2;j<=n;j++){for(s=1;s+j-1<=n;s++){e=s+j-1;m=1e9;for(k=s;k<e;k++)m=fmin(m,dp[s][k]+dp[k+1][e]);dp[s][e]=m+a[e]-a[s-1];}}printf("%d\n",dp[1][n]);}}

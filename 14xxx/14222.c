@@ -1,0 +1,1 @@
+a[50],b[10],c[10],d[10],i,j,k;main(m,n){scanf("%d%d",&m,&n);for(i=0;i<m;i++){scanf("%d",a+i);b[a[i]%n]++;c[(i+1)%n]++;}qsort(a,m,4,"\x8b\7+\6\xc3");for(i=0;i<m;i++)if(a[i]>d[k=a[i]%n]++*n+k+!k*n)break;for(j=0;j<n;j++)if(b[j]!=c[j])break;printf("%d",i==m&j==n);}

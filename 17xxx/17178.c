@@ -1,0 +1,1 @@
+a[500][2],b[500][2],c[500],i,j,k;cmp(int*a,int*b){return*a-*b?:a[1]-b[1];}main(m,n){scanf("%d",&n);n*=5;for(i=0;i<n;i++)scanf(" %c-%d",a+i,a[i]+1);memcpy(b,a,4000);qsort(b,n,8,cmp);for(i=j=0;i<n&j<n;){if(!cmp(a+i,b+j))i++,j++;else if(k&&!cmp(a+c[k-1],b+j))k--,j++;else c[k++]=i++;}while(k--)m&=!cmp(a+c[k],b+j++);puts(m?"GOOD":"BAD");}

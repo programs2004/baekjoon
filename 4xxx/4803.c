@@ -1,0 +1,1 @@
+a[501],i,j,m,n,u,v;f(x){return a[x]-x?f(a[x]):x;}main(s){for(;scanf(s="%d%d",&m,&n),m;printf("Case %d: ",++i),printf(j?j-1?"A forest of %d trees. ":"There is one tree. ":"No trees. ",j)){for(j=m;j;j--)a[j]=j;for(;n--;u=f(u),v=f(v),u*=u!=v,u?a[u]=v:(a[v]=u))scanf(s,&u,&v);while(m)j+=a[m]==m--;}}

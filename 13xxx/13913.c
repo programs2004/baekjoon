@@ -1,0 +1,1 @@
+a[1<<20],b[1<<20],c[1<<20];i,j=1,k,l;p(x){if(x>=0&x<1e6&!b[x])b[a[j++]=x]=b[c[x]=k]+1;}main(n){scanf("%d%d",a,&n);for(c[*a]-=b[*a]=1;k=a[i++],n-k;p(k-1),p(k+1))p(k*2);for(i=b[k]-1;k>=0;k=c[a[l++]=k]);for(a[l++]=i;l--;printf("%d ",a[l]));}

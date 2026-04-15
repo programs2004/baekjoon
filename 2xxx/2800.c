@@ -1,0 +1,1 @@
+char s[201],ans[1024][201],strcmp();a[10],b[10],c[10],i,j,k,m,n;f(x){if(x){f(x-1);s[b[x]]=0;s[c[x]]=0;f(x-1);s[b[x]]=40;s[c[x]]=41;}else{for(i=j=0;i<m;i++)if(s[i])ans[n][j++]=s[i];n++;}}main(){scanf("%s%n",s,&m);for(i=0;i<m;i++){if(s[i]==40)a[j++]=i;if(s[i]==41){b[++k]=a[--j];c[k]=i;}}f(k);qsort(ans,n,201,strcmp);for(i=1;i<n;i++)if(strcmp(ans+i,ans+i+1))puts(ans+i);}

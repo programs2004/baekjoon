@@ -1,0 +1,1 @@
+a['~~'];i,j,k,n;f(p,q,r,s){for(i=s=r*r;i--;s-=a[(p+i/r)*n+q+i%r]);s&&s-r*r?f(p,q,r/=2),f(p+r,q,r),f(p,q+=r,r),f(p+r,q,r):(j++,k+=!s);}main(){while(~scanf("%d",n?a+i++:&n));f(0,0,n);printf("%d %d",j-k,k);}

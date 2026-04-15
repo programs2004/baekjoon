@@ -1,0 +1,1 @@
+a[21],i;f(p,q,r,s){if(!q)return 0;if(!p)return-1e4;r=f(p-1,q);for(s=0;p;p--){s+=a[p];r=fmax(r,s+f(p-1,q-1));}return r;}main(m,n){scanf("%d%d",&m,&n);for(i=1;i<=m;i++)scanf("%d",a+i);printf("%d",f(m,n));}

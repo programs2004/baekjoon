@@ -1,0 +1,1 @@
+a[200],b[200];i,j,k;main(m,n){for(gets(a);~scanf("%d%d",&m,&n);printf("%d ",k)){for(i=j=k=0;i<m;scanf("%d",b+i++))a[i]=i;for(;m;m=j-m?a[i]=a[j],b[i++]=b[j++]:a[k++,j++]-n)for(m=i;--m>j&b[m]<=b[j];);}}

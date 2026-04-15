@@ -1,0 +1,1 @@
+char a[21],b[21],c[128],strcmp();f(x){if(a[x]){for(int i='a';i<='z';i++)if(c[i]){b[x]=i;c[i]--;f(x+1);c[i]++;b[x]=0;}}else puts(b);}main(n){scanf("%d",&n);while(n--){memset(c,0,128);scanf("%s",a);for(int i=0;a[i];i++)c[a[i]]++;f(0);}}

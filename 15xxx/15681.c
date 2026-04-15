@@ -1,0 +1,1 @@
+int*a[1<<17],b[1<<17],c[1<<17];f(u,p,v){if(!c[u])while(b[u]--){v=a[u][b[u]];if(v!=p)c[u]+=f(v,u);}return c[u]+=1;}main(m,n,u,v){for(scanf("%d%d%*d",&m,&n);--m;a[u][b[u]++]=v,a[v][b[v]++]=u){scanf("%d%d",&u,&v);a[u]=realloc(a[u],b[u]*4+4);a[v]=realloc(a[v],b[v]*4+4);}for(f(n,0);~scanf("%d",&m);printf("%d ",c[m]));}

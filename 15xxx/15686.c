@@ -1,0 +1,1 @@
+a[100],b[13],c[13],p,q,r,k=1e9,m,n;f(x,i,j,s,t){if(r==m){s=0;for(i=0;i<p;i++){t=1e6;for(j=0;j<r;j++)t=fmin(t,abs(a[i]/100-b[c[j]]/100)+abs(a[i]%100-b[c[j]]%100));s+=t;}k=k<s?k:s;return;}for(i=x;i<q;i++){c[r++]=i;f(i+1);r--;}}main(i,j,t){scanf("%d%d",&n,&m);for(i=1;i<=n;i++)for(j=1;j<=n;j++){scanf("%d",&t);if(t==1)a[p++]=i*100+j;if(t==2)b[q++]=i*100+j;}f(0);printf("%d",k);}

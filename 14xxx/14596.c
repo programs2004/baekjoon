@@ -1,0 +1,1 @@
+a[11][12],i,j,k=1e6;main(m,n,x){scanf("%d%d",&m,&n);for(i=1;i<=m;i++){a[i][0]=a[i][n+1]=1e6;for(j=1;j<=n;j++)scanf("%d",a[i]+j);}for(i=1;i<=m;i++)for(j=1;j<=n;j++){scanf("%d",&x);x-=a[i][j];a[i][j]=x*x+fmin(fmin(a[i-1][j-1],a[i-1][j]),a[i-1][j+1]);if(i==m)k=fmin(k,a[m][j]);}printf("%d",k);}

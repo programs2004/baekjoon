@@ -1,0 +1,1 @@
+long i,j,k,x1,y1,x2,y2;a[200000];f(p,q,r){while(p<q)a[r=(p+q)/2]>k?q=r:(p=r+1);return q;}main(m,n,t){scanf("%d%d",&m,&n);for(i=0;i<m;i++)scanf("%ld%ld%d",&x1,&y1,a+i);qsort(a,m,4,"\x8b\7+\6\xc3");for(i=0;i<n;i++){scanf("%ld%ld%d",&x2,&y2,&t);if(x1*x2>=0&y1*y2>=0&x1*y2==x2*y1){k+=t;j=f(0,m);}printf("%d\n",m-j);}}

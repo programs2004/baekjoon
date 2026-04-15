@@ -1,0 +1,1 @@
+a[10][10],b[10][1024],n;f(u,x,v,m){if(x==(1<<n)-1)return a[u][0];if(b[u][x])return b[u][x];m=1e8;for(v=0;v<n;v++)if(!(x&(1<<v)))m=fmin(m,a[u][v]+f(v,x|(1<<v)));return b[u][x]=m;}main(i,j,k){scanf("%d",&n);for(i=0;i<n;i++)for(j=0;j<n;j++){scanf("%d",&k);a[i][j]=k?:1e8;}printf("%d",f(0,1));}

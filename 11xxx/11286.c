@@ -1,0 +1,1 @@
+a[1<<17];i;c(p,q){return abs(a[p])-abs(a[q])?:a[p]-a[q];}f(p,q){a[p]^=a[q]^(a[q]=a[p]);}g(p,q){c(p,q=p/2)<0&p>1?f(p,q),g(q):0;}h(p,q){c(p,q+=c(q+1,q=p*2)<0&q+1<i)>0&q<i?f(p,q),h(q):0;}main(n){for(gets(&n);~scanf("%d",&n);n?a[++i]=n,g(i):printf("%d ",i?f(1,i),h(1),a[i--]:0));}

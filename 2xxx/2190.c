@@ -1,0 +1,1 @@
+long i,j,k,r,c,rd,cd,cnt,ans,a[100],b[100];main(n){scanf("%d%ld%ld",&n,&r,&c);for(i=0;i<n;i++)scanf("%ld%ld",a+i,b+i);for(i=0;i<n;i++)for(j=0;j<n;j++){cnt=0;for(k=0;k<n;k++){rd=a[k]-a[i];cd=b[k]-b[j];if(0<=rd&rd<=r&0<=cd&cd<=c)cnt++;}ans=fmax(ans,cnt);}printf("%d",ans);}

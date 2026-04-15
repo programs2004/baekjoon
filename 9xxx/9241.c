@@ -1,0 +1,1 @@
+char a[1<<20],b[1<<20];i,j,k;main(m,n){scanf("%s%s",a,b);m=strlen(a);n=strlen(b);k=m<n?m:n;for(i=0;i<k;i++)if(a[i]!=b[i])break;for(j=1;j<=k;j++)if(a[m-j]!=b[n-j])break;printf("%.f",fmax(n-i-j+1,n>m?n-m:0));}

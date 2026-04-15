@@ -1,0 +1,1 @@
+struct T{int x,y;}a[1<<19],b[1<<19],t;c[1<<19];n=~1;main(m){while(~scanf("%d",&m))a[n++]=b[n]=(struct T){m,c[n]=n};for(qsort(a,n,8,"\x8b\7+\6\xc3");n--;){t=b[n],b[n]=b[m=c[a[n].y]],b[c[t.y]=m]=t;if(m-n&&!--a[-1].x)for(m=0;m<a[-2].x;printf("%d ",b[m++]));}a[-1].x>0&&puts("-1");}

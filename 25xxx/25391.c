@@ -1,0 +1,1 @@
+long ans;a[1<<18][2],i;main(x,m,n){scanf("%d%d%d",&x,&m,&n);for(i=0;i<x;i++)scanf("%d%d",a[i]+1,a+i);qsort(a,x,8,"\x8b\6+\7\xc3");qsort(a[n]+1,x-n,8,"\x8b\6+\7\xc3");for(i=0;i<m+n;i++)ans+=a[i][1];printf("%ld",ans);}

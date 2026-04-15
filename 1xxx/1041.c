@@ -1,0 +1,1 @@
+long n,s;a[6];main(i){scanf("%d",&n);for(i=0;i<6;i++)scanf("%d",a+i);if(n==1){qsort(a,6,4,"\x8b\7+\6\xc3");for(i=0;i<5;i++)s+=a[i];}else{a[0]=fmin(a[0],a[5]);a[1]=fmin(a[1],a[4]);a[2]=fmin(a[2],a[3]);qsort(a,3,4,"\x8b\7+\6\xc3");s+=a[0]*((n-1)*(n-2)*4+(n-2)*(n-2));s+=(a[0]+a[1])*((n-1)*4+(n-2)*4);s+=(a[0]+a[1]+a[2])*4;}printf("%ld",s);}

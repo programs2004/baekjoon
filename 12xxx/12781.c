@@ -1,0 +1,1 @@
+long p(a,b,c,d,e,f){return(a-c)*1L*(b-f)-(a-e)*1L*(b-d);}main(a,b,c,d,e,f,g,h){scanf("%d%d%d%d%d%d%d%d",&a,&b,&c,&d,&e,&f,&g,&h);printf("%d",p(a,b,c,d,e,f)*p(a,b,c,d,g,h)<0&p(e,f,g,h,a,b)*p(e,f,g,h,c,d)<0);}

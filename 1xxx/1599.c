@@ -1,0 +1,1 @@
+s[50][13],i,j;f(x,y){return x-107?x-110||y-103?x>110?x+1:x:111:99;}g(char*x,char*y){int p,q;for(i=j=0;x[i]|y[j];i++,j++){p=f(x[i],x[i+1]);q=f(y[j],y[j+1]);i+=p==111;j+=q==111;if(p-q)return p-q;}return 0;}main(n){scanf("%d",&n);for(i=0;i<n;i++)scanf("%s",s+i);qsort(s,n,52,g);for(i=0;i<n;i++)puts(s+i);}

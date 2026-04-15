@@ -1,0 +1,1 @@
+long a[100000000],i,j,k,m,n;long f(long b,long e,long k){while(b<e){long m=(b+e)/2;if(a[m]<=k)b=m+1;else e=m;}return e;}main(){a[0]=2;for(i=1;a[i-1]<=1e16;i++)a[i]=a[i-1]+i*3+1;scanf("%ld",&m);while(m--){scanf("%ld",&n);j=f(0,i,n)-1;k=a[j];if(k<=n&n<=j+k)printf("%ld ",n*3-1);else printf("%ld ",n*3-2);}}

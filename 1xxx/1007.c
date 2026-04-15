@@ -1,0 +1,1 @@
+float k;a[20],b[20],c[20],m,n;f(i,j,x,y){if(j==n/2){for(i=x=y=0;i<n;i++){x+=a[i]*(c[i]?-1:1);y+=b[i]*(c[i]?-1:1);}k=fmin(k,sqrt(pow(x,2)+pow(y,2)));}else{for(;i<n;i++){c[i]=1;f(i+1,j+1);c[i]=0;}}}main(i){scanf("%d",&m);while(m--){scanf("%d",&n);for(i=0;i<n;i++)scanf("%d%d",a+i,b+i);k=1e6;f(0,0);printf("%f ",k);}}

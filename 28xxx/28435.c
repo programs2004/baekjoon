@@ -1,0 +1,1 @@
+long i,j,k=1e9+7;a[1<<17];p(x,y){for(y=1;x--;y=y*2%k);return y;}main(x,m,n){scanf("%d%d",&m,&n);for(i=m;i--;a[x%n]++)scanf("%d",&x);j=*a+1;for(i=1;i<(n+1)/2;i++)j=j*(p(a[i])+p(a[n-i])-1)%k;if(n%2==0)j=j*(a[n/2]+1)%k;j=(j-m-1+k)%k;printf("%d",j);}

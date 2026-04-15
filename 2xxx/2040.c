@@ -1,0 +1,1 @@
+a[3001],b[3001],i,j,k;main(n){scanf("%d",&n);for(i=0;i<3;i++){for(j=1;j<=n;j++){scanf("%d",a+j);a[j]+=a[j-1];b[j]=1e8;}for(j=1;j<=n;j++)for(k=1;k<=j;k++)b[j]=fmin(b[j],(a[j]-a[k-1])-b[k-1]);puts(b[n]<0?"A":b[n]>0?"B":"D");}}

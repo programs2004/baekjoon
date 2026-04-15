@@ -1,0 +1,1 @@
+a[400],b[20];k,m=1e9,n;f(p,q,r,s,i,j){for(i=n;i--;)for(j=n;j--;)s==n/2?r=a[i*n+j],p+=r*(b[i]&b[j]),q+=r*!(b[i]|b[j]):i<r|j||(f(0,b[i]++,i+1,s+1),b[i]--);s==n/2?m=fmin(m,abs(p-q)):0;}main(){for(scanf("%d",&n);~scanf("%d",a+k++););f(0,0,0,0);printf("%d",m);}

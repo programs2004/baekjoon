@@ -1,0 +1,1 @@
+a[3001][3001],i,j,k,l=1e9+9;main(m,n){scanf("%d%d",&m,&n);for(i=1;i<=m;i++)for(j=1;j<=n;j++){scanf(" %c",&k);a[i][j]+=1;a[i][j]%=l;if(k==66|k==83)a[i+1][j]=(a[i][j]+a[i+1][j])%l;if(k==66|k==69)a[i][j+1]=(a[i][j]+a[i][j+1])%l;}printf("%d",a[m][n]);}

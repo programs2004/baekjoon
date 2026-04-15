@@ -1,0 +1,1 @@
+a[30],b[1<<16],i,j,k;f(s,e,w){if(w>1e9)return;if(s<e)f(s+1,e,w),f(s+1,e,w+a[s]);else b[j++]=w;}g(s,e,w,x){while(s<e){x=(s+e)/2;if(b[x]>w)e=x;else s=x+1;}return e;}main(x,m,n){scanf("%d%d",&m,&n);for(i=0;i<m;i++)scanf("%d",a+i);f(0,m/2,0);x=j;f(m/2,m,0);qsort(b,x,4,"\x8b\7+\6\xc3");for(i=x;i<j;i++)k+=g(0,x,n-b[i]);printf("%d",k);}

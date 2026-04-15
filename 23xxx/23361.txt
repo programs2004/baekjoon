@@ -1,0 +1,10 @@
+0 0
+:1 >a Za8 0 >b Zb3 >c Zc3 >d Zd3 >e Ze3 >f Zf3 >g Zg3 >h Zh3 >i Zi3 >j Zj3 >k Zk3 >l Zl3 >m Zm3
+:2 >n Zn3 <n J2
+:3 0
+:4 >n Zn5 <n J4
+:5 <a <b Zb6 <c Zc6 <d Zd6 <e Ze6 <f Zf6 <g Zg6 <h Zh6 <i Zi6 <j Zj6 <k Zk6 <l Zl6 <m Zm6 0
+:6 >n Zn7 <n J6
+:7 <a Zb1 <b Zc1 <c Zd1 <d Ze1 <e Zf1 <f Zg1 <g Zh1 <h Zi1 <i Zj1 <j Zk1 <k Zl1 <l Zm1 <m J1
+:8 >n Zn9 <n J8
+:9

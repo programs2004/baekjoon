@@ -1,0 +1,1 @@
+typedef struct{int s[3],x,y;}T;T a[99999];i,j,k;c(T*p,T*q){return p->x-q->x?:p->y-q->y?:strcmp(q,p);}main(m,n){for(scanf("%*d%d",&m);~scanf("%s%n",a+i,&n);i+=m<n)a[i].y=n;for(qsort(a,i,20,c);j<i;j++)c(a+j,a+j-1)?memcpy(a+k++,a+j,20):a[k-1].x++;for(qsort(a,k,20,c);k--;puts(a+k));}

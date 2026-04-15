@@ -1,0 +1,1 @@
+a[1<<17][2],b[1<<17],i,j,k=1e5;f(p,q,r,s){while(p<q)a[s=(p+q)/2][0]<r?p=s+1:(q=s);return q;}main(n){scanf("%d",&n);for(i=0;i<n;i++)scanf("%d%d",a+i,a[i]+1);qsort(a,n,8,"\x8b\7+\6\xc3");for(i=0;i<n;i++){j=f(0,n,a[i][0]-a[i][1]);b[i]=b[j-1]+i-j;k=fmin(k,b[i]+n+~i);}printf("%d",k);}

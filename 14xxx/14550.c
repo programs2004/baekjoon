@@ -1,0 +1,1 @@
+a[210],b[210],i,j,k;main(m,n,x){while(scanf("%d%d%d",&m,&n,&x),m){for(i=1;i<m+n;i++){a[i]=0;b[i]=k=-1e8;}for(i=1;i<=m;i++)scanf("%d",a+i);while(x--)for(i=m+n-1;i>=1;i--)for(j=1;j<=i&j<=n;j++)if(b[i-j]+1e8)b[i]=fmax(b[i],a[i]+b[i-j]);for(i=m+1;i<m+n;i++)k=fmax(k,b[i]);printf("%d ",k);}}

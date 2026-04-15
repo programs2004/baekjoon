@@ -1,0 +1,1 @@
+a[10][10],b[10],c[10],d[10],i,j,k=10,m,n;f(p,q,r,s){d[p]=1;for(r=0;r<b[p];r++){if(a[p][r]==n){k=k<q?k:q;break;}for(s=0;s<m;s++)if(p!=s&!d[s]&a[p][r]==a[s][0])f(s,q+1);}d[p]=0;}main(){scanf("%d",&m);for(i=0;i<m;i++){scanf("%d",b+i);for(j=0;j<b[i];j++){scanf("%d",a[i]+j);if(!a[i][j])c[i]=1;}}scanf("%d",&n);for(i=0;i<m;i++)if(c[i])f(i,0);printf("%d",k>9?-1:k);}

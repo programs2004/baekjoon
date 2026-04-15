@@ -1,0 +1,1 @@
+char c;a[128],i,j;main(m,n){a[32]=1;for(i=0;i<3;i++){scanf("%d",&n);for(j=0;j<n;j++){scanf(" %c",&c);a[c]=i<2;}}scanf("%d ",&n);for(i=0;i<n;i++){c=getchar();if(a[c]){if(!m){puts("");m=1;}}else{putchar(c);m=0;}}}

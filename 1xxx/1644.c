@@ -1,0 +1,1 @@
+a[4000001],b[283147],i,j,k,p,q,r,s;main(n){k=q=scanf("%d",&n);for(i=2;i<=n;i++)if(!a[i]){b[k]=b[k-1]+i;k++;for(j=i*2;j<=n;j+=i)a[j]=1;}while(q<k){s=b[q]-b[p];if(s>n)p++;if(s<n)q++;if(s==n)p++,r++;}printf("%d",r);}

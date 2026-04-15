@@ -1,0 +1,1 @@
+a[1<<18],b[1<<19],i,j,k,x,y,ans=-2e9;max(x,y){return x>y?x:y;}main(m,n,o){scanf("%d%d%d",&m,&n,&o);for(i=0;i<m*n;i++)scanf("%d",a+i);memset(b+n,-127,1e6);for(i=0;i<m*n;i++)for(j=1;j<=o;j++)for(k=j-o;k<=o-j;k++){x=i/n-j;y=i%n+k;if(x>=0&y>=0&y<n)b[i]=max(b[i],a[i]*a[x*n+y]+b[x*n+y]);}for(i=1;i<=n;i++)ans=max(ans,b[m*n-i]);printf("%d",ans);}

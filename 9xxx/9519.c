@@ -1,0 +1,1 @@
+char a[1001],b[1001],c[1001];i,j,k;main(n){scanf("%d%s",&n,a);k=strlen(a);strcpy(b,a);for(i=1;i<=n;i++){for(j=0;j<k;j+=2)c[j/2]=b[j];for(j=1;j<k;j+=2)c[k-j/2-1]=b[j];strcpy(b,c);if(!strcmp(a,b)){n%=i;i=0;}}puts(b);}
